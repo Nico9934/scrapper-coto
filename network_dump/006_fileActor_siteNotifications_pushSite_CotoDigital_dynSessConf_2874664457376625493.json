@@ -1,0 +1,13 @@
+{
+  "codigoError": "0",
+  "result": {
+    "btnClose": null,
+    "btnConfirm": null,
+    "@class": "atg.dto.cvirtual.DtoSiteNotification",
+    "description": null,
+    "enabled": false,
+    "imageIcon": null,
+    "title": null
+  },
+  "mensajeError": "ok"
+}

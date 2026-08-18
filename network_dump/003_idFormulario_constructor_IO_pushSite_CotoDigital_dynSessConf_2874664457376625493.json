@@ -1,0 +1,31 @@
+{
+  "codigoError": "0",
+  "productoDetalle": [
+    {
+      "nombre": "enabled",
+      "formulario": "constructor_IO",
+      "valor": "S"
+    },
+    {
+      "nombre": "relatedSearches",
+      "formulario": "constructor_IO",
+      "valor": "S"
+    },
+    {
+      "nombre": "recomendationConstructor",
+      "formulario": "constructor_IO",
+      "valor": "S"
+    },
+    {
+      "nombre": "chatAgent_enabled",
+      "formulario": "constructor_IO",
+      "valor": "S"
+    },
+    {
+      "nombre": "chatAgent_selectedPickup",
+      "formulario": "constructor_IO",
+      "valor": "220,710,065,085,090,129,131,182,185,056,063,107,109,160,181,197,061,178,075,133,209,092,165,219,091,184,189,204,215,238,060,064,078,188"
+    }
+  ],
+  "mensajeError": "Listado de paràmetros"
+}

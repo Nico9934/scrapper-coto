@@ -1,0 +1,198 @@
+{
+  "response": {
+    "results": [
+      {
+        "data": {
+          "id": "fideos"
+        },
+        "value": "fideos",
+        "is_slotted": false,
+        "labels": {},
+        "strategy": {
+          "id": "bestsellers",
+          "type": "purchase_cnt_14d_w_fallbacks"
+        },
+        "matched_terms": []
+      },
+      {
+        "data": {
+          "id": "leche"
+        },
+        "value": "leche",
+        "is_slotted": false,
+        "labels": {},
+        "strategy": {
+          "id": "bestsellers",
+          "type": "purchase_cnt_14d_w_fallbacks"
+        },
+        "matched_terms": []
+      },
+      {
+        "data": {
+          "id": "manteca"
+        },
+        "value": "manteca",
+        "is_slotted": false,
+        "labels": {},
+        "strategy": {
+          "id": "bestsellers",
+          "type": "purchase_cnt_14d_w_fallbacks"
+        },
+        "matched_terms": []
+      },
+      {
+        "data": {
+          "id": "galletitas"
+        },
+        "value": "galletitas",
+        "is_slotted": false,
+        "labels": {},
+        "strategy": {
+          "id": "bestsellers",
+          "type": "purchase_cnt_14d_w_fallbacks"
+        },
+        "matched_terms": []
+      },
+      {
+        "data": {
+          "id": "papel higienico"
+        },
+        "value": "papel higienico",
+        "is_slotted": false,
+        "labels": {},
+        "strategy": {
+          "id": "bestsellers",
+          "type": "purchase_cnt_14d_w_fallbacks"
+        },
+        "matched_terms": []
+      },
+      {
+        "data": {
+          "id": "arroz"
+        },
+        "value": "arroz",
+        "is_slotted": false,
+        "labels": {},
+        "strategy": {
+          "id": "bestsellers",
+          "type": "purchase_cnt_14d_w_fallbacks"
+        },
+        "matched_terms": []
+      },
+      {
+        "data": {
+          "id": "yerba"
+        },
+        "value": "yerba",
+        "is_slotted": false,
+        "labels": {},
+        "strategy": {
+          "id": "bestsellers",
+          "type": "purchase_cnt_14d_w_fallbacks"
+        },
+        "matched_terms": []
+      },
+      {
+        "data": {
+          "id": "azucar"
+        },
+        "value": "azucar",
+        "is_slotted": false,
+        "labels": {},
+        "strategy": {
+          "id": "bestsellers",
+          "type": "purchase_cnt_14d_w_fallbacks"
+        },
+        "matched_terms": []
+      },
+      {
+        "data": {
+          "id": "dulce de leche"
+        },
+        "value": "dulce de leche",
+        "is_slotted": false,
+        "labels": {},
+        "strategy": {
+          "id": "bestsellers",
+          "type": "purchase_cnt_14d_w_fallbacks"
+        },
+        "matched_terms": []
+      },
+      {
+        "data": {
+          "id": "atun"
+        },
+        "value": "atun",
+        "is_slotted": false,
+        "labels": {},
+        "strategy": {
+          "id": "bestsellers",
+          "type": "purchase_cnt_14d_w_fallbacks"
+        },
+        "matched_terms": []
+      }
+    ],
+    "total_num_results": 10,
+    "pod": {
+      "id": "popular-searches",
+      "display_name": "popular-searches",
+      "channels": [
+        "site"
+      ]
+    }
+  },
+  "result_id": "e1bdc350-f036-498c-ae9e-6ffb86e4e411",
+  "request": {
+    "section": "Search Suggestions",
+    "origin_referrer": "/productos/agua-sin-gas-mineral-villavicencio-2000c-/_/R-00574450-00574450-200",
+    "features": {
+      "query_items": true,
+      "a_a_test": true,
+      "auto_generated_refined_query_rules": true,
+      "manual_searchandizing": true,
+      "personalization": true,
+      "filter_items": true,
+      "use_reranker_service_for_search": false,
+      "use_reranker_service_for_browse": false,
+      "use_reranker_service_for_all": false,
+      "custom_autosuggest_ui": false,
+      "disable_test_only_global_rules_search": false,
+      "disable_test_only_global_rules_browse": false,
+      "use_enriched_attributes_as_fuzzy_searchable": false,
+      "recommendations_merge_allowlist_rules": false,
+      "disable_test_only_tag_rules": false,
+      "reranker_transformations_browse": false,
+      "refined_tag_rules": true,
+      "reranker_transformations_search": false,
+      "reranker_transformations_autocomplete": false,
+      "variation_selection": false,
+      "use_llm_label_sort": false,
+      "use_ces_blending": false
+    },
+    "feature_variants": {
+      "query_items": "query_items_ctr_and_l2r",
+      "a_a_test": null,
+      "auto_generated_refined_query_rules": "default_rules",
+      "manual_searchandizing": null,
+      "personalization": "default_personalization",
+      "filter_items": "filter_items_w_atcs_and_purchases",
+      "use_reranker_service_for_search": null,
+      "use_reranker_service_for_browse": null,
+      "use_reranker_service_for_all": null,
+      "custom_autosuggest_ui": null,
+      "disable_test_only_global_rules_search": null,
+      "disable_test_only_global_rules_browse": null,
+      "use_enriched_attributes_as_fuzzy_searchable": null,
+      "recommendations_merge_allowlist_rules": null,
+      "disable_test_only_tag_rules": null,
+      "reranker_transformations_browse": null,
+      "refined_tag_rules": null,
+      "reranker_transformations_search": null,
+      "reranker_transformations_autocomplete": null,
+      "variation_selection": null,
+      "use_llm_label_sort": null,
+      "use_ces_blending": null
+    },
+    "pod_id": "popular-searches"
+  }
+}

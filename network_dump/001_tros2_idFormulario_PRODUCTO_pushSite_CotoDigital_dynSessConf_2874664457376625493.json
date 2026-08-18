@@ -1,0 +1,26 @@
+{
+  "codigoError": "0",
+  "productoDetalle": [
+    {
+      "nombre": "saltoCantidad",
+      "formulario": "PRODUCTO",
+      "valor": "1"
+    },
+    {
+      "nombre": "saltoCantidadPesable",
+      "formulario": "PRODUCTO",
+      "valor": "0.25"
+    },
+    {
+      "nombre": "cantidadMinima",
+      "formulario": "PRODUCTO",
+      "valor": "1"
+    },
+    {
+      "nombre": "cantidadMinimaPesable",
+      "formulario": "PRODUCTO",
+      "valor": "0.25"
+    }
+  ],
+  "mensajeError": "Listado de paràmetros"
+}

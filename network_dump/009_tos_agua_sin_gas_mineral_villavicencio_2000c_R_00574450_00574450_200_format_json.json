@@ -1,0 +1,1274 @@
+{
+  "contents": [
+    {
+      "Bottom": [],
+      "Top": [],
+      "Main": [
+        {
+          "breadcrumbsConstructor": [
+            {
+              "groupId": "CDigiRootCategory",
+              "label": "Inicio",
+              "url": "/"
+            },
+            {
+              "groupId": "catv00001256",
+              "label": "Bebidas",
+              "url": "/categorias/bebidas"
+            },
+            {
+              "groupId": "catv00001301",
+              "label": "Bebidas sin Alcohol",
+              "url": "/categorias/bebidas-sin-alcohol"
+            },
+            {
+              "groupId": "catv00004086",
+              "label": "Aguas",
+              "url": "/categorias/aguas"
+            },
+            {
+              "groupId": "catv00001535",
+              "label": "Aguas y Sodas",
+              "url": "/categorias/aguas-y-sodas"
+            }
+          ],
+          "displayNamePropertyAlias": "displayName",
+          "record": {
+            "@class": "com.endeca.infront.cartridge.model.Record",
+            "detailsAction": null,
+            "numRecords": 0,
+            "attributes": {
+              "product.language": [
+                "español"
+              ],
+              "product.description": [
+                "Agua Sin Gas Mineral Villavicencio 2000c"
+              ],
+              "product.brand": [
+                "VILLAVICENCIO"
+              ],
+              "record.type": [
+                "Producto",
+                "SKU"
+              ],
+              "product.sDisp_220": [
+                "1004"
+              ],
+              "sku.description": [
+                "Agua Sin Gas Mineral Villavicencio 2000c"
+              ],
+              "sku.displayName": [
+                "Agua Sin Gas Mineral Villavicencio 2000c"
+              ],
+              "sku.referencePrice": [
+                "1525.000000"
+              ],
+              "product.averageCustomerRating": [
+                "0"
+              ],
+              "product.mediumImage.url": [
+                "https://static.cotodigital3.com.ar/sitios/fotos/medium/00574400/00574450.jpg"
+              ],
+              "sku.unit_of_measure": [
+                "litres"
+              ],
+              "product.disallowAsRecommendation": [
+                "0"
+              ],
+              "sku.creationDate": [
+                "1698634800000"
+              ],
+              "sku.endDate": [
+                "32506394714894"
+              ],
+              "product.sDisp_131": [
+                "1004"
+              ],
+              "product.sDisp_133": [
+                "1001"
+              ],
+              "product.esPeque": [
+                "1"
+              ],
+              "product.CLASE": [
+                "1"
+              ],
+              "product.cantForm": [
+                "1"
+              ],
+              "sku.repositoryId": [
+                "sku00574450"
+              ],
+              "product.unidades.descUnidad": [
+                "UNI"
+              ],
+              "product.sDisp_215": [
+                "1004"
+              ],
+              "product.LCLASE": [
+                "AGUA MINERAL Y SODAS"
+              ],
+              "product.sDisp_219": [
+                "1004"
+              ],
+              "product.category": [
+                "Aguas sin Gas"
+              ],
+              "product.idTipoGrupo": [
+                "1"
+              ],
+              "product.creationDate": [
+                "1698634800000"
+              ],
+              "product.nonreturnable": [
+                "0"
+              ],
+              "product.dtoCaracteristicas": [
+                "[{\"nombre\":\"MARCA\",\"descripcion\":\"VILLAVICENCIO\"}]"
+              ],
+              "product.LDEPAR": [
+                "BEBIDAS SIN ALCOHOL"
+              ],
+              "product.DEPTO": [
+                "37"
+              ],
+              "product.daysAvailable": [
+                "1008"
+              ],
+              "sku.quantity": [
+                "2000"
+              ],
+              "product.dateAvailable": [
+                "1698634800000"
+              ],
+              "product.sDisp_238": [
+                "1004"
+              ],
+              "product.sDisp_092": [
+                "1004"
+              ],
+              "product.sDisp_165": [
+                "1004"
+              ],
+              "product.sDisp_160": [
+                "1004"
+              ],
+              "allAncestors.repositoryId": [
+                "CDigiRootCategory",
+                "catv00001256",
+                "catv00001301",
+                "catv00001535",
+                "catv00003681",
+                "catv00004086"
+              ],
+              "product.TOTALDEVENTAS": [
+                "1648.0"
+              ],
+              "product.dtoDescuentos": [
+                "[{\"id\":\"36764052\",\"textoVigencia\":\" \",\"textoPrecioRegular\":\"Precio Contado: $3050\",\"precioRegular\":\"\",\"textoDescuento\":\"35%Dto\",\"precioDescuento\":\"$1982.50\",\"imagenDescuento\":\" \",\"comentarios\":\" No acumulable con otras promos\"}]"
+              ],
+              "product.sDisp_085": [
+                "1004"
+              ],
+              "product.sDisp_188": [
+                "1004"
+              ],
+              "product.sDisp_189": [
+                "1004"
+              ],
+              "product.sDisp_184": [
+                "1004"
+              ],
+              "product.sDisp_185": [
+                "1004"
+              ],
+              "product.displayName": [
+                "Agua Sin Gas Mineral Villavicencio 2000c"
+              ],
+              "product.sDisp_181": [
+                "1004"
+              ],
+              "product.sDisp_182": [
+                "1004"
+              ],
+              "product.dtoDescuentosMediosPago": [
+                "[]"
+              ],
+              "product.unidades.esPesable": [
+                "0"
+              ],
+              "product.priceListPair": [
+                "priceList200"
+              ],
+              "product.auxiliaryMedia": [
+                "{\"imagenes\":[],\"videos\":[]}"
+              ],
+              "sku.siteId": [
+                "CotoDigital"
+              ],
+              "product.sDisp_091": [
+                "1004"
+              ],
+              "product.sDisp_090": [
+                "1004"
+              ],
+              "product.briefDescription": [
+                "Agua Sin Gas Mineral Villavicencio 2000c"
+              ],
+              "sku.baseUrl": [
+                "atgrep:/ProductCatalog/sku/sku00574450"
+              ],
+              "product.sDisp_075": [
+                "1004"
+              ],
+              "product.sDisp_178": [
+                "1004"
+              ],
+              "product.eanPrincipal": [
+                "7799155000197"
+              ],
+              "product.sDisp_078": [
+                "1001"
+              ],
+              "product.sDisp_109": [
+                "1001"
+              ],
+              "product.siteId": [
+                "CotoDigital"
+              ],
+              "sku.startDate": [
+                "0"
+              ],
+              "product.catalogId": [
+                "CDigiCatalog"
+              ],
+              "product.repositoryId": [
+                "prod00574450"
+              ],
+              "product.sDisp_107": [
+                "1004"
+              ],
+              "sku.margin": [
+                "0.000000"
+              ],
+              "product.MARCA": [
+                "VILLAVICENCIO"
+              ],
+              "record.id": [
+                "00574450-00574450-200"
+              ],
+              "product.cFormato": [
+                "Litro "
+              ],
+              "product.tipoOferta": [
+                "Hasta 40% DTO!!",
+                "Todas las Ofertas"
+              ],
+              "product.sDisp_063": [
+                "1004"
+              ],
+              "product.sDisp_064": [
+                "1004"
+              ],
+              "product.sDisp_065": [
+                "1004"
+              ],
+              "product.endDate": [
+                "32506394714894"
+              ],
+              "product.sDisp_060": [
+                "1001"
+              ],
+              "product.sDisp_061": [
+                "1001"
+              ],
+              "sku.activePrice": [
+                "3050.000000"
+              ],
+              "product.sDisp_400": [
+                "1001"
+              ],
+              "product.sDisp_209": [
+                "1004"
+              ],
+              "sku.url": [
+                "atgrep:/ProductCatalog/sku/sku00574450?_product=prod00574450&catalog=CDigiCatalog&locale=es_AR&priceListPair=priceList200"
+              ],
+              "product.FAMILIA": [
+                "Aguas sin Gas"
+              ],
+              "product.sDisp_204": [
+                "1004"
+              ],
+              "record.source": [
+                "ProductCatalog"
+              ],
+              "product.sDisp_200": [
+                "1004"
+              ],
+              "product.startDate": [
+                "0"
+              ],
+              "sku.dtoPrice": [
+                "{\"id\":\"pl200_00574450\",\"skuId\":\"sku00574450\",\"precioLista\":3050.0,\"precio\":1525.0,\"precioSinImp\":2520.66,\"imagenOferta1\":\"oferta.png\"}"
+              ],
+              "product.url": [
+                "atgrep:/ProductCatalog/sku/sku00574450?_product=prod00574450&catalog=CDigiCatalog&locale=es_AR&priceListPair=priceList200"
+              ],
+              "allAncestors.displayName": [
+                "Aguas",
+                "Aguas sin Gas",
+                "Aguas y Sodas",
+                "Bebidas",
+                "Bebidas sin Alcohol",
+                "CotoDigital"
+              ],
+              "parentCategory.displayName": [
+                "Aguas sin Gas"
+              ],
+              "product.largeImage.url": [
+                "https://static.cotodigital3.com.ar/sitios/fotos/large/00574400/00574450.jpg"
+              ],
+              "product.sDisp_710": [
+                "1001"
+              ],
+              "product.sDisp_197": [
+                "1004"
+              ],
+              "product.sDisp_056": [
+                "1004"
+              ],
+              "product.sDisp_129": [
+                "1004"
+              ],
+              "product.ldescr": [
+                "Agua Sin Gas Mineral Villavicencio 2000c"
+              ],
+              "product.baseUrl": [
+                "atgrep:/ProductCatalog/sku/sku00574450"
+              ],
+              "product.keywords": [
+                "AGUA  SIN  GAS  MINERAL  VILLAVICENCIO  2000c BEBIDAS BEBIDAS  SIN  ALCOHOL AGUAS AGUAS  Y  SODAS AGUAS  SIN  GAS BEBIDAS  SIN  ALCOHOL AGUA  MINERAL  Y  SODAS"
+              ],
+              "sku.onSaleText": [
+                "0"
+              ],
+              "product.longDescription": [
+                "Agua Sin Gas Mineral Villavicencio 2000c"
+              ]
+            },
+            "records": null
+          },
+          "selectionProperties": {
+            "color": "sku.color",
+            "size": "sku.size"
+          },
+          "json-ld": "{   \"@context\": \"https://schema.org\",   \"@type\": \"Product\",   \"name\": \"Agua Sin Gas Mineral Villavicencio 2000c\",   \"image\": \"https://static.cotodigital3.com.ar/sitios/fotos/medium/00574400/00574450.jpg\",   \"description\": \"Agua Sin Gas Mineral Villavicencio 2000c\",   \"sku\": \"sku00574450\",   \"brand\": {     \"@type\": \"Brand\",     \"name\": \"VILLAVICENCIO\"   },   \"offers\": {     \"@type\": \"Offer\",     \"priceCurrency\": \"ARS\",     \"price\": 3050.000000,     \"availability\": \"https://schema.org/InStock\"   } }",
+          "@type": "Product_Detail",
+          "endeca:auditInfo": {
+            "ecr:resourcePath": "content/NuevoSitio/Productos/Producto Sin Visitados",
+            "ecr:innerPath": "Main[0]"
+          },
+          "name": "Product Detail",
+          "selections": {},
+          "breadcrumbs": [
+            {
+              "name": "CotoDigital",
+              "url": "/categoria/_/N-7guz69?Nf=product.startDate%7CLTEQ+1.7858016E12%7C%7Cproduct.endDate%7CGTEQ+1.7858016E12&Nr=AND%28product.sDisp_200%3A1004%2Cproduct.language%3Aespa%C3%B1ol%2COR%28product.siteId%3ACotoDigital%29%29&format=json"
+            },
+            {
+              "name": "Bebidas",
+              "url": "/categoria/_/N-1c1jy9y?Nf=product.startDate%7CLTEQ+1.7858016E12%7C%7Cproduct.endDate%7CGTEQ+1.7858016E12&Nr=AND%28product.sDisp_200%3A1004%2Cproduct.language%3Aespa%C3%B1ol%2COR%28product.siteId%3ACotoDigital%29%29&format=json"
+            },
+            {
+              "name": "Bebidas sin Alcohol",
+              "url": "/categoria/_/N-j9f2pv?Nf=product.startDate%7CLTEQ+1.7858016E12%7C%7Cproduct.endDate%7CGTEQ+1.7858016E12&Nr=AND%28product.sDisp_200%3A1004%2Cproduct.language%3Aespa%C3%B1ol%2COR%28product.siteId%3ACotoDigital%29%29&format=json"
+            },
+            {
+              "name": "Aguas",
+              "url": "/categoria/_/N-17xtqou?Nf=product.startDate%7CLTEQ+1.7858016E12%7C%7Cproduct.endDate%7CGTEQ+1.7858016E12&Nr=AND%28product.sDisp_200%3A1004%2Cproduct.language%3Aespa%C3%B1ol%2COR%28product.siteId%3ACotoDigital%29%29&format=json"
+            },
+            {
+              "name": "Aguas y Sodas",
+              "url": "/categoria/_/N-njq75e?Nf=product.startDate%7CLTEQ+1.7858016E12%7C%7Cproduct.endDate%7CGTEQ+1.7858016E12&Nr=AND%28product.sDisp_200%3A1004%2Cproduct.language%3Aespa%C3%B1ol%2COR%28product.siteId%3ACotoDigital%29%29&format=json"
+            },
+            {
+              "name": "Aguas sin Gas",
+              "url": "/categoria/_/N-1al9xov?Nf=product.startDate%7CLTEQ+1.7858016E12%7C%7Cproduct.endDate%7CGTEQ+1.7858016E12&Nr=AND%28product.sDisp_200%3A1004%2Cproduct.language%3Aespa%C3%B1ol%2COR%28product.siteId%3ACotoDigital%29%29&format=json"
+            }
+          ],
+          "swatches": {}
+        }
+      ],
+      "keywordsSEO": "",
+      "descriptionSEO": "",
+      "Header": [
+        {
+          "templateTypes": [
+            "Header_Slot"
+          ],
+          "contents": [
+            {
+              "Bottom": [
+                {
+                  "displayNamePropertyAlias": "displayName",
+                  "@type": "Header_Category",
+                  "name": "Menu Categorias",
+                  "endeca:auditInfo": {
+                    "ecr:resourcePath": "content/Headers/Main/Header con Horarios a la Derecha",
+                    "ecr:innerPath": "Bottom[0]"
+                  }
+                }
+              ],
+              "Top": [
+                {
+                  "displayNamePropertyAlias": "displayName",
+                  "@type": "Header_Top",
+                  "name": "Header_Top",
+                  "endeca:auditInfo": {
+                    "ecr:resourcePath": "content/Headers/Main/Header con Horarios a la Derecha",
+                    "ecr:innerPath": "Top[0]"
+                  },
+                  "subitems": [
+                    {
+                      "linkClass": "",
+                      "@type": "Header_Menu_Item",
+                      "link": {
+                        "@class": "com.endeca.infront.cartridge.model.LinkBuilder",
+                        "linkType": null,
+                        "path": null,
+                        "queryString": null
+                      },
+                      "name": "1",
+                      "endeca:auditInfo": {
+                        "ecr:resourcePath": "content/Headers/Main/Header con Horarios a la Derecha",
+                        "ecr:innerPath": "Top[0]/subitems[0]"
+                      },
+                      "label": "",
+                      "Suscription": [],
+                      "subitems": []
+                    },
+                    {
+                      "linkClass": "",
+                      "@type": "Header_Menu_Item",
+                      "link": {
+                        "@class": "com.endeca.infront.cartridge.model.LinkBuilder",
+                        "linkType": "Global",
+                        "path": null,
+                        "queryString": null
+                      },
+                      "name": "2",
+                      "endeca:auditInfo": {
+                        "ecr:resourcePath": "content/Headers/Main/Header con Horarios a la Derecha",
+                        "ecr:innerPath": "Top[0]/subitems[1]"
+                      },
+                      "label": "",
+                      "Suscription": [],
+                      "subitems": []
+                    },
+                    {
+                      "linkClass": "",
+                      "@type": "Header_Menu_Item",
+                      "link": {
+                        "@class": "com.endeca.infront.cartridge.model.LinkBuilder",
+                        "linkType": "Global",
+                        "path": null,
+                        "queryString": null
+                      },
+                      "name": "3",
+                      "endeca:auditInfo": {
+                        "ecr:resourcePath": "content/Headers/Main/Header con Horarios a la Derecha",
+                        "ecr:innerPath": "Top[0]/subitems[2]"
+                      },
+                      "label": "",
+                      "Suscription": [],
+                      "subitems": []
+                    },
+                    {
+                      "linkClass": "",
+                      "@type": "Header_Menu_Item",
+                      "link": {
+                        "@class": "com.endeca.infront.cartridge.model.LinkBuilder",
+                        "linkType": "Global",
+                        "path": null,
+                        "queryString": null
+                      },
+                      "name": "4",
+                      "endeca:auditInfo": {
+                        "ecr:resourcePath": "content/Headers/Main/Header con Horarios a la Derecha",
+                        "ecr:innerPath": "Top[0]/subitems[3]"
+                      },
+                      "label": "",
+                      "Suscription": [],
+                      "subitems": []
+                    },
+                    {
+                      "@type": "Header_Menu_Item_Horarios_Entrega",
+                      "name": "Horario de Entrega",
+                      "endeca:auditInfo": {
+                        "ecr:resourcePath": "content/Headers/Main/Header con Horarios a la Derecha",
+                        "ecr:innerPath": "Top[0]/subitems[4]"
+                      },
+                      "label": "Horario de Entrega"
+                    }
+                  ]
+                }
+              ],
+              "@type": "Header_Section",
+              "name": "Header Section",
+              "endeca:auditInfo": {
+                "ecr:resourcePath": "content/Headers/Main/Header con Horarios a la Derecha",
+                "ecr:innerPath": null
+              },
+              "Mobile": [
+                {
+                  "displayNamePropertyAlias": "displayName",
+                  "@type": "Header_Mobile_Search",
+                  "name": "Header Mobile Search",
+                  "endeca:auditInfo": {
+                    "ecr:resourcePath": "content/Headers/Main/Header con Horarios a la Derecha",
+                    "ecr:innerPath": "Mobile[0]"
+                  }
+                },
+                {
+                  "displayNamePropertyAlias": "displayName",
+                  "@type": "Header_Mobile_Menu",
+                  "name": "Header Mobile Menu",
+                  "endeca:auditInfo": {
+                    "ecr:resourcePath": "content/Headers/Main/Header con Horarios a la Derecha",
+                    "ecr:innerPath": "Mobile[1]"
+                  }
+                }
+              ],
+              "Center": [
+                {
+                  "displayNamePropertyAlias": "displayName",
+                  "urlImage": "https://www.cotodigital3.com.ar/sitios/cdigi/static/content/images/nuevositio/header/logo_coto.png",
+                  "linkClass": "",
+                  "image_src": "",
+                  "@type": "Header_Logo",
+                  "link": {
+                    "@class": "com.endeca.infront.cartridge.model.LinkBuilder",
+                    "linkType": "Global",
+                    "path": "/",
+                    "queryString": null
+                  },
+                  "name": "Header Logo",
+                  "endeca:auditInfo": {
+                    "ecr:resourcePath": "content/Headers/Main/Header con Horarios a la Derecha",
+                    "ecr:innerPath": "Center[0]"
+                  }
+                },
+                {
+                  "displayNamePropertyAlias": "displayName",
+                  "@type": "Header_Search",
+                  "name": "Buscador",
+                  "endeca:auditInfo": {
+                    "ecr:resourcePath": "content/Headers/Main/Header con Horarios a la Derecha",
+                    "ecr:innerPath": "Center[1]"
+                  }
+                },
+                {
+                  "displayNamePropertyAlias": "displayName",
+                  "@type": "Header_Banner",
+                  "name": "Header Banner Publicidad",
+                  "endeca:auditInfo": {
+                    "ecr:resourcePath": "content/Headers/Main/Header con Horarios a la Derecha",
+                    "ecr:innerPath": "Center[2]"
+                  }
+                },
+                {
+                  "displayNamePropertyAlias": "displayName",
+                  "@type": "Header_Notifications",
+                  "name": "Header Notifications",
+                  "endeca:auditInfo": {
+                    "ecr:resourcePath": "content/Headers/Main/Header con Horarios a la Derecha",
+                    "ecr:innerPath": "Center[3]"
+                  }
+                },
+                {
+                  "displayNamePropertyAlias": "displayName",
+                  "@type": "Header_Cart",
+                  "name": "mini cart",
+                  "endeca:auditInfo": {
+                    "ecr:resourcePath": "content/Headers/Main/Header con Horarios a la Derecha",
+                    "ecr:innerPath": "Center[4]"
+                  }
+                },
+                {
+                  "displayNamePropertyAlias": "displayName",
+                  "@type": "Header_User",
+                  "name": "Registro-Menu usuario",
+                  "endeca:auditInfo": {
+                    "ecr:resourcePath": "content/Headers/Main/Header con Horarios a la Derecha",
+                    "ecr:innerPath": "Center[5]"
+                  }
+                }
+              ]
+            }
+          ],
+          "@type": "Header_Slot",
+          "name": "Slot for Header items",
+          "endeca:auditInfo": {
+            "ecr:resourcePath": "content/NuevoSitio/Productos/Producto Sin Visitados",
+            "ecr:innerPath": "Header[0]"
+          },
+          "contentPaths": [
+            "/content/Headers/Main"
+          ],
+          "ruleLimit": "1",
+          "templateIds": []
+        }
+      ],
+      "@type": "Product_LandingPage",
+      "name": "Product Page",
+      "endeca:auditInfo": {
+        "ecr:resourcePath": "content/NuevoSitio/Productos/Producto Sin Visitados",
+        "ecr:innerPath": null
+      },
+      "titleSEO": "",
+      "Footer": [
+        {
+          "templateTypes": [
+            "Footer_Slot"
+          ],
+          "contents": [
+            {
+              "FooterBottom": [
+                {
+                  "content": "<div class=\"caption\">2021 | Todos los derechos reservados - COTO C.I.C.S.A.</div>\n\n<div class=\"carteles-legales\">\n<ul>\n\t<li class=\"proteccion-datos-personales\"><a href=\"https://www.argentina.gob.ar/aaip/datospersonales\" target=\"_blank\"><img alt=\"\" src=\"https://static.cotodigital3.com.ar/sitios/cdigi/static/content/images/nuevositio/footer/etiquetas/proteccion-datos-personales.png\" /></a></li>\n\t<li class=\"defensa-consumidor-1\"><a href=\"https://buenosaires.gob.ar/jefaturadegabinete/atencion-ciudadana-y-gestion-comunal/defensa-al-consumidor\" target=\"_blank\"><img alt=\"\" src=\"https://static.cotodigital3.com.ar/sitios/cdigi/static/content/images/nuevositio/footer/etiquetas/defensa-al-consumidor.jpg\" /></a></li>\n\t<li class=\"defensa-consumidor-provincia\"><a href=\"https://www.gba.gob.ar/defensaconsumidores\" target=\"_blank\"><img alt=\"\" src=\"https://static.cotodigital3.com.ar/sitios/cdigi/static/content/images/nuevositio/footer/etiquetas/defensa-al-consumidor-provincia.jpg\" /></a></li>\n\t<li class=\"defensa-consumidor-santa-fe\"><a href=\"https://www.santafe.gob.ar/tramites\" target=\"_blank\"><img alt=\"\" src=\"https://static.cotodigital3.com.ar/sitios/cdigi/static/content/images/nuevositio/footer/etiquetas/defensa-al-consumidor-santa-fe.jpg\" /></a></li>\n\t<li class=\"clave-fiscal\"><a href=\"https://servicioscf.afip.gob.ar/publico/denuncias/denunciaCD.aspx\" target=\"_blank\"><img alt=\"\" src=\"https://static.cotodigital3.com.ar/sitios/cdigi/static/content/images/nuevositio/footer/etiquetas/clave-fiscal.jpg\" /></a></li>\n\t<li class=\"defensa-consumidor-entre-rios\"><a href=\"https://portal.entrerios.gov.ar/produccion/defensaconsumidor/inicio\" target=\"_blank\"><img alt=\"\" src=\"https://static.cotodigital3.com.ar/sitios/cdigi/static/content/images/nuevositio/footer/etiquetas/defensa-al-consumidor-entre-rios.jpg\" /></a></li>\n\t<li class=\"defensa-consumidor-mendoza\"><a href=\"https://www.mendoza.gov.ar/consumidores/\" target=\"_blank\"><img alt=\"\" src=\"https://static.cotodigital3.com.ar/sitios/cdigi/static/content/images/nuevositio/footer/etiquetas/defensa-al-consumidor-mendoza.jpg\" /></a></li>\n\t<li class=\"defensa-consumidor-neuquen\"><a href=\"https://proteccionalconsumidor.neuquen.gob.ar/\" target=\"_blank\"><img alt=\"\" src=\"https://static.cotodigital3.com.ar/sitios/cdigi/static/content/images/nuevositio/footer/etiquetas/defensa-al-consumidor-neuquen.jpg\" /></a></li>\n\t<li class=\"defensa-consumidor-2\"><a href=\"https://www.argentina.gob.ar/produccion/defensadelconsumidor\" target=\"_blank\"><img alt=\"\" src=\"https://static.cotodigital3.com.ar/sitios/cdigi/static/content/images/nuevositio/footer/etiquetas/defensa-al-consumidor_2.jpg\" /></a></li>\n\t<li><a href=\"https://buenosaires.gob.ar/gcaba_historico/gobierno/atencion-ciudadana/defensa-al-consumidor\" target=\"_blank\"><img alt=\"Defensa al Consumidor | Buenos Aires Ciudad\" src=\"https://www.coto.com.ar/images/defcons02.jpg\" /></a></li>\n\t<li><a href=\"https://proteccionalconsumidor.neuquen.gob.ar/\" target=\"_blank\"><img alt=\"Protección al Consumidor\" src=\"https://www.coto.com.ar/images/defcons07b.jpg\" /></a></li>\n\t<li><a href=\"https://www.coto.com.ar/appcotows/preciosleyqr/pricelist_185.html\" target=\"_blank\"><img alt=\"Canasta Neuquén 2026\" src=\"https://www.coto.com.ar/images/canastanqn2026b.jpg\" /></a></li>\n</ul>\n\n<div class=\"caption detalles-coto\">COTO C.I.C.S.A. CUIT: 30-54808315-6 - Nombre comercial: COTO - WWW.COTO.COM.AR. - Paysand&uacute; 1842 de la Ciudad Aut&oacute;noma de Buenos Aires. Correo electr&oacute;nico de servicio de atenci&oacute;n al consumidor: info@coto.com.ar.<br />\nDefensa de las y los Consumidores. Para reclamos <a href=\"https://autogestion.produccion.gob.ar/consumidores\">haz click ac&aacute;</a></div>\n</div>",
+                  "linkClass": "",
+                  "image_src": "",
+                  "@type": "Footer_HTML",
+                  "name": "legales",
+                  "endeca:auditInfo": {
+                    "ecr:resourcePath": "content/Footers/Main/Footer",
+                    "ecr:innerPath": "FooterBottom[0]"
+                  }
+                }
+              ],
+              "@type": "Footer_Section",
+              "FooterCenter": [
+                {
+                  "linkClass": "categorias",
+                  "@type": "Footer_Menu",
+                  "link": {
+                    "@class": "com.endeca.infront.cartridge.model.LinkBuilder",
+                    "linkType": null,
+                    "path": null,
+                    "queryString": null
+                  },
+                  "name": "Categorias",
+                  "endeca:auditInfo": {
+                    "ecr:resourcePath": "content/Footers/Main/Footer",
+                    "ecr:innerPath": "FooterCenter[0]"
+                  },
+                  "label": "Categorías",
+                  "subitems": [
+                    {
+                      "isButton": false,
+                      "linkClass": "",
+                      "@type": "Footer_MenuItem",
+                      "link": {
+                        "@class": "com.endeca.infront.cartridge.model.LinkBuilder",
+                        "linkType": "Global",
+                        "path": "/sitios/cdigi/productos/categorias/catalogo-frescos-lácteos/catv00001295",
+                        "queryString": null
+                      },
+                      "name": "Lacteos",
+                      "endeca:auditInfo": {
+                        "ecr:resourcePath": "content/Footers/Main/Footer",
+                        "ecr:innerPath": "FooterCenter[0]/subitems[0]"
+                      },
+                      "typeRedirect": "Navigation State",
+                      "label": "Lácteos",
+                      "src": "",
+                      "subitems": [],
+                      "isIMG": false
+                    },
+                    {
+                      "isButton": false,
+                      "linkClass": "",
+                      "@type": "Footer_MenuItem",
+                      "link": {
+                        "@class": "com.endeca.infront.cartridge.model.LinkBuilder",
+                        "linkType": "Global",
+                        "path": "/sitios/cdigi/productos/categorias/catalogo-bebidas/catv00001256",
+                        "queryString": null
+                      },
+                      "name": "Bebidas",
+                      "endeca:auditInfo": {
+                        "ecr:resourcePath": "content/Footers/Main/Footer",
+                        "ecr:innerPath": "FooterCenter[0]/subitems[1]"
+                      },
+                      "typeRedirect": "Navigation State",
+                      "label": "Bebidas",
+                      "src": "",
+                      "subitems": [],
+                      "isIMG": false
+                    },
+                    {
+                      "isButton": false,
+                      "linkClass": "",
+                      "@type": "Footer_MenuItem",
+                      "link": {
+                        "@class": "com.endeca.infront.cartridge.model.LinkBuilder",
+                        "linkType": "Global",
+                        "path": "/sitios/cdigi/productos/categorias/catalogo-congelados/catv00001296",
+                        "queryString": null
+                      },
+                      "name": "Congelados",
+                      "endeca:auditInfo": {
+                        "ecr:resourcePath": "content/Footers/Main/Footer",
+                        "ecr:innerPath": "FooterCenter[0]/subitems[2]"
+                      },
+                      "typeRedirect": "Navigation State",
+                      "label": "Congelados",
+                      "src": "",
+                      "subitems": [],
+                      "isIMG": false
+                    },
+                    {
+                      "isButton": false,
+                      "linkClass": "",
+                      "@type": "Footer_MenuItem",
+                      "link": {
+                        "@class": "com.endeca.infront.cartridge.model.LinkBuilder",
+                        "linkType": "Global",
+                        "path": "/sitios/cdigi/productos/categorias/catalogo-limpieza/catv00001258",
+                        "queryString": null
+                      },
+                      "name": "Limpieza",
+                      "endeca:auditInfo": {
+                        "ecr:resourcePath": "content/Footers/Main/Footer",
+                        "ecr:innerPath": "FooterCenter[0]/subitems[3]"
+                      },
+                      "typeRedirect": "Navigation State",
+                      "label": "Limpieza",
+                      "src": "",
+                      "subitems": [],
+                      "isIMG": false
+                    },
+                    {
+                      "isButton": false,
+                      "linkClass": "",
+                      "@type": "Footer_MenuItem",
+                      "link": {
+                        "@class": "com.endeca.infront.cartridge.model.LinkBuilder",
+                        "linkType": "Global",
+                        "path": "/sitios/cdigi/productos/categorias/catalogo-perfumería/catv00001257",
+                        "queryString": null
+                      },
+                      "name": "Perfumería",
+                      "endeca:auditInfo": {
+                        "ecr:resourcePath": "content/Footers/Main/Footer",
+                        "ecr:innerPath": "FooterCenter[0]/subitems[4]"
+                      },
+                      "typeRedirect": "Navigation State",
+                      "label": "Perfumería",
+                      "src": "",
+                      "subitems": [],
+                      "isIMG": false
+                    },
+                    {
+                      "isButton": false,
+                      "linkClass": "",
+                      "@type": "Footer_MenuItem",
+                      "link": {
+                        "@class": "com.endeca.infront.cartridge.model.LinkBuilder",
+                        "linkType": "Global",
+                        "path": "/sitios/cdigi/productos/categorias/catalogo-electro/catv00001990",
+                        "queryString": null
+                      },
+                      "name": "Electros",
+                      "endeca:auditInfo": {
+                        "ecr:resourcePath": "content/Footers/Main/Footer",
+                        "ecr:innerPath": "FooterCenter[0]/subitems[5]"
+                      },
+                      "typeRedirect": "Navigation State",
+                      "label": "Electros",
+                      "src": "",
+                      "subitems": [],
+                      "isIMG": false
+                    },
+                    {
+                      "isButton": false,
+                      "linkClass": "",
+                      "@type": "Footer_MenuItem",
+                      "link": {
+                        "@class": "com.endeca.infront.cartridge.model.LinkBuilder",
+                        "linkType": "Global",
+                        "path": "/sitios/cdigi/productos/categorias/catalogo-textil/catv00001259",
+                        "queryString": null
+                      },
+                      "name": "Textil",
+                      "endeca:auditInfo": {
+                        "ecr:resourcePath": "content/Footers/Main/Footer",
+                        "ecr:innerPath": "FooterCenter[0]/subitems[6]"
+                      },
+                      "typeRedirect": "Navigation State",
+                      "label": "Textil",
+                      "src": "",
+                      "subitems": [],
+                      "isIMG": false
+                    },
+                    {
+                      "isButton": false,
+                      "linkClass": "",
+                      "@type": "Footer_MenuItem",
+                      "link": {
+                        "@class": "com.endeca.infront.cartridge.model.LinkBuilder",
+                        "linkType": "Global",
+                        "path": "/sitios/cdigi/productos/categorias/catalogo-hogar/catv00001260",
+                        "queryString": null
+                      },
+                      "name": "Hogar",
+                      "endeca:auditInfo": {
+                        "ecr:resourcePath": "content/Footers/Main/Footer",
+                        "ecr:innerPath": "FooterCenter[0]/subitems[7]"
+                      },
+                      "typeRedirect": "Navigation State",
+                      "label": "Hogar",
+                      "src": "",
+                      "subitems": [],
+                      "isIMG": false
+                    }
+                  ]
+                },
+                {
+                  "linkClass": "sobre-nosotros",
+                  "@type": "Footer_Menu",
+                  "link": {
+                    "@class": "com.endeca.infront.cartridge.model.LinkBuilder",
+                    "linkType": null,
+                    "path": null,
+                    "queryString": null
+                  },
+                  "name": "Links de Interés",
+                  "endeca:auditInfo": {
+                    "ecr:resourcePath": "content/Footers/Main/Footer",
+                    "ecr:innerPath": "FooterCenter[1]"
+                  },
+                  "label": "Links de Interés",
+                  "subitems": [
+                    {
+                      "isButton": false,
+                      "linkClass": "",
+                      "@type": "Footer_MenuItem",
+                      "link": {
+                        "@class": "com.endeca.infront.cartridge.model.LinkBuilder",
+                        "linkType": "Global",
+                        "path": "https://www.coto.com.ar/institucional/institucional.asp",
+                        "queryString": null
+                      },
+                      "name": "Institucional",
+                      "endeca:auditInfo": {
+                        "ecr:resourcePath": "content/Footers/Main/Footer",
+                        "ecr:innerPath": "FooterCenter[1]/subitems[0]"
+                      },
+                      "typeRedirect": "Navigation State",
+                      "label": "Institucional",
+                      "src": "",
+                      "subitems": [],
+                      "isIMG": false
+                    },
+                    {
+                      "isButton": false,
+                      "linkClass": "",
+                      "@type": "Footer_MenuItem",
+                      "link": {
+                        "@class": "com.endeca.infront.cartridge.model.LinkBuilder",
+                        "linkType": "Global",
+                        "path": "https://www.coto.com.ar/empleos/#/home",
+                        "queryString": null
+                      },
+                      "name": "Trabajá con nosotros",
+                      "endeca:auditInfo": {
+                        "ecr:resourcePath": "content/Footers/Main/Footer",
+                        "ecr:innerPath": "FooterCenter[1]/subitems[1]"
+                      },
+                      "typeRedirect": "Global",
+                      "label": "Trabajá con nosotros",
+                      "src": "",
+                      "subitems": [],
+                      "isIMG": false
+                    },
+                    {
+                      "isButton": false,
+                      "linkClass": "",
+                      "@type": "Footer_MenuItem",
+                      "link": {
+                        "@class": "com.endeca.infront.cartridge.model.LinkBuilder",
+                        "linkType": "Global",
+                        "path": "https://www.cotodigital.com.ar/sitios/cdigi/descuentos",
+                        "queryString": null
+                      },
+                      "name": "Descuentos",
+                      "endeca:auditInfo": {
+                        "ecr:resourcePath": "content/Footers/Main/Footer",
+                        "ecr:innerPath": "FooterCenter[1]/subitems[2]"
+                      },
+                      "typeRedirect": "Global",
+                      "label": "Descuentos",
+                      "src": "",
+                      "subitems": [],
+                      "isIMG": false
+                    },
+                    {
+                      "isButton": false,
+                      "linkClass": "",
+                      "@type": "Footer_MenuItem",
+                      "link": {
+                        "@class": "com.endeca.infront.cartridge.model.LinkBuilder",
+                        "linkType": "Global",
+                        "path": "https://www.cotodigital.com.ar/sitios/cdigi/productos/ofertas/todas-las-ofertas",
+                        "queryString": null
+                      },
+                      "name": "Ofertas",
+                      "endeca:auditInfo": {
+                        "ecr:resourcePath": "content/Footers/Main/Footer",
+                        "ecr:innerPath": "FooterCenter[1]/subitems[3]"
+                      },
+                      "typeRedirect": "",
+                      "label": "Ofertas",
+                      "src": "",
+                      "subitems": [],
+                      "isIMG": false
+                    },
+                    {
+                      "isButton": false,
+                      "linkClass": "",
+                      "@type": "Footer_MenuItem",
+                      "link": {
+                        "@class": "com.endeca.infront.cartridge.model.LinkBuilder",
+                        "linkType": "Global",
+                        "path": "https://www.coto.com.ar/catalogos",
+                        "queryString": null
+                      },
+                      "name": "Catálogos",
+                      "endeca:auditInfo": {
+                        "ecr:resourcePath": "content/Footers/Main/Footer",
+                        "ecr:innerPath": "FooterCenter[1]/subitems[4]"
+                      },
+                      "typeRedirect": "Global",
+                      "label": "Catálogos",
+                      "src": "",
+                      "subitems": [],
+                      "isIMG": false
+                    },
+                    {
+                      "isButton": false,
+                      "linkClass": "",
+                      "@type": "Footer_MenuItem",
+                      "link": {
+                        "@class": "com.endeca.infront.cartridge.model.LinkBuilder",
+                        "linkType": "Global",
+                        "path": "https://www.coto.com.ar/sucursales",
+                        "queryString": null
+                      },
+                      "name": "Nuestras Sucursales",
+                      "endeca:auditInfo": {
+                        "ecr:resourcePath": "content/Footers/Main/Footer",
+                        "ecr:innerPath": "FooterCenter[1]/subitems[5]"
+                      },
+                      "typeRedirect": "Global",
+                      "label": "Nuestras Sucursales",
+                      "src": "",
+                      "subitems": [],
+                      "isIMG": false
+                    },
+                    {
+                      "isButton": false,
+                      "linkClass": "",
+                      "@type": "Footer_MenuItem",
+                      "link": {
+                        "@class": "com.endeca.infront.cartridge.model.LinkBuilder",
+                        "linkType": "Global",
+                        "path": "https://www.coto.com.ar/legales",
+                        "queryString": null
+                      },
+                      "name": "Legales",
+                      "endeca:auditInfo": {
+                        "ecr:resourcePath": "content/Footers/Main/Footer",
+                        "ecr:innerPath": "FooterCenter[1]/subitems[6]"
+                      },
+                      "typeRedirect": "Global",
+                      "label": "Legales",
+                      "src": "",
+                      "subitems": [],
+                      "isIMG": false
+                    },
+                    {
+                      "isButton": false,
+                      "linkClass": "",
+                      "@type": "Footer_MenuItem",
+                      "link": {
+                        "@class": "com.endeca.infront.cartridge.model.LinkBuilder",
+                        "linkType": "Global",
+                        "path": "https://www.tarjetatci.com.ar",
+                        "queryString": null
+                      },
+                      "name": "Tarjeta TCI",
+                      "endeca:auditInfo": {
+                        "ecr:resourcePath": "content/Footers/Main/Footer",
+                        "ecr:innerPath": "FooterCenter[1]/subitems[7]"
+                      },
+                      "typeRedirect": "",
+                      "label": "Tarjeta TCI",
+                      "src": "",
+                      "subitems": [],
+                      "isIMG": false
+                    },
+                    {
+                      "isButton": false,
+                      "linkClass": "",
+                      "@type": "Footer_MenuItem",
+                      "link": {
+                        "@class": "com.endeca.infront.cartridge.model.LinkBuilder",
+                        "linkType": "Global",
+                        "path": "https://www.ze.com.ar",
+                        "queryString": null
+                      },
+                      "name": "Zona E!",
+                      "endeca:auditInfo": {
+                        "ecr:resourcePath": "content/Footers/Main/Footer",
+                        "ecr:innerPath": "FooterCenter[1]/subitems[8]"
+                      },
+                      "typeRedirect": "",
+                      "label": "Zona E!",
+                      "src": "",
+                      "subitems": [],
+                      "isIMG": false
+                    }
+                  ]
+                },
+                {
+                  "linkClass": "servicio-cliente",
+                  "@type": "Footer_Menu",
+                  "link": {
+                    "@class": "com.endeca.infront.cartridge.model.LinkBuilder",
+                    "linkType": null,
+                    "path": null,
+                    "queryString": null
+                  },
+                  "name": "Servicio al Cliente",
+                  "endeca:auditInfo": {
+                    "ecr:resourcePath": "content/Footers/Main/Footer",
+                    "ecr:innerPath": "FooterCenter[2]"
+                  },
+                  "label": "Servicio al Cliente",
+                  "subitems": [
+                    {
+                      "isButton": true,
+                      "linkClass": "btn btn-arrepentimiento",
+                      "@type": "Footer_MenuItem",
+                      "link": {
+                        "@class": "com.endeca.infront.cartridge.model.LinkBuilder",
+                        "linkType": "Global",
+                        "path": "https://coto.s1gateway.com/pe/zvXxmA1f5f9d",
+                        "queryString": null
+                      },
+                      "name": "Libro de Quejas Online",
+                      "endeca:auditInfo": {
+                        "ecr:resourcePath": "content/Footers/Main/Footer",
+                        "ecr:innerPath": "FooterCenter[2]/subitems[0]"
+                      },
+                      "typeRedirect": "Global",
+                      "label": "Libro de Quejas Online",
+                      "src": "",
+                      "subitems": [],
+                      "isIMG": false
+                    },
+                    {
+                      "isButton": true,
+                      "linkClass": "btn btn-arrepentimiento",
+                      "@type": "Footer_MenuItem",
+                      "link": {
+                        "@class": "com.endeca.infront.cartridge.model.LinkBuilder",
+                        "linkType": "Global",
+                        "path": "https://coto.s1gateway.com/pe/60fa448ad76ec2f325d31d7b98df4197efbf8aeb546c1e645f23659bca41800ff4c102bc0f963e5b",
+                        "queryString": null
+                      },
+                      "name": "Botón de Arrepentimiento",
+                      "endeca:auditInfo": {
+                        "ecr:resourcePath": "content/Footers/Main/Footer",
+                        "ecr:innerPath": "FooterCenter[2]/subitems[1]"
+                      },
+                      "typeRedirect": "Global",
+                      "label": "Botón de Arrepentimiento",
+                      "src": "",
+                      "subitems": [],
+                      "isIMG": false
+                    },
+                    {
+                      "isButton": true,
+                      "linkClass": "btn btn-arrepentimiento",
+                      "@type": "Footer_MenuItem",
+                      "link": {
+                        "@class": "com.endeca.infront.cartridge.model.LinkBuilder",
+                        "linkType": "Global",
+                        "path": "https://coto.s1gateway.com/pe/4058e90c83b0596e9f4d4114a009d886743b7948161c29ac41698db284d8f70dcbde7143bb421c02",
+                        "queryString": null
+                      },
+                      "name": "Botón Baja de Servicio",
+                      "endeca:auditInfo": {
+                        "ecr:resourcePath": "content/Footers/Main/Footer",
+                        "ecr:innerPath": "FooterCenter[2]/subitems[2]"
+                      },
+                      "typeRedirect": "Global",
+                      "label": "Baja de Servicio",
+                      "src": "",
+                      "subitems": [],
+                      "isIMG": false
+                    },
+                    {
+                      "isButton": false,
+                      "linkClass": "",
+                      "@type": "Footer_MenuItem",
+                      "link": {
+                        "@class": "com.endeca.infront.cartridge.model.LinkBuilder",
+                        "linkType": "Global",
+                        "path": "/sitios/cdigi/ayuda?s=1",
+                        "queryString": null
+                      },
+                      "name": "Preguntas Frecuentes",
+                      "endeca:auditInfo": {
+                        "ecr:resourcePath": "content/Footers/Main/Footer",
+                        "ecr:innerPath": "FooterCenter[2]/subitems[3]"
+                      },
+                      "typeRedirect": "Navigation State",
+                      "label": "Preguntas Frecuentes",
+                      "src": "",
+                      "subitems": [],
+                      "isIMG": false
+                    },
+                    {
+                      "isButton": false,
+                      "linkClass": "",
+                      "@type": "Footer_MenuItem",
+                      "link": {
+                        "@class": "com.endeca.infront.cartridge.model.LinkBuilder",
+                        "linkType": "Global",
+                        "path": "/sitios/cdigi/ayuda?s=2",
+                        "queryString": null
+                      },
+                      "name": "Términos y Condiciones",
+                      "endeca:auditInfo": {
+                        "ecr:resourcePath": "content/Footers/Main/Footer",
+                        "ecr:innerPath": "FooterCenter[2]/subitems[4]"
+                      },
+                      "typeRedirect": "Navigation State",
+                      "label": "Términos y Condiciones",
+                      "src": "",
+                      "subitems": [],
+                      "isIMG": false
+                    }
+                  ]
+                },
+                {
+                  "content": "<div class=\"col-f contacto\">\n<h4>Cont&aacute;ctanos</h4>\n\n<p>Horario de atenci&oacute;n: Lunes a Viernes de 8:00 a 22:00 hs y S&aacute;bados de 8hs a 19:00hs.</p>\n\n<div class=\"telefono-contacto\"><img alt=\"\" src=\"https://static.cotodigital3.com.ar/sitios/cdigi/static/content/images/nuevositio/footer/icono-telefono.png\" />\n<h2><a href=\"tel:0800-888-4848\">0800-888-4848</a></h2>\n</div>\n\n<div class=\"mail-contacto\"><img alt=\"\" src=\"https://static.cotodigital3.com.ar/sitios/cdigi/static/content/images/nuevositio/footer/icono-email.png\" /> <a href=\"mailto:ayuda_cotodigital@cotodigital.com.ar\">ayuda_cotodigital@cotodigital.com.ar</a></div>\n\n<div class=\"whatsapp-contacto\"><img alt=\"\" src=\"https://static.cotodigital3.com.ar/sitios/cdigi/static/content/images/nuevositio/footer/icono_whatsapp.png\" /> <span> </span>\n\n<p><span><a href=\"https://wa.me/5491126412851\" target=\"'_blank'\"><span style=\"font-size: 18px; display: block;\">+54 9 1126412851</span>WhatsApp Exclusivo de COTO Digital</a> </span></p>\n<span> </span></div>\n</div>\n\n<div class=\"col-f redes-sociales\">\n<h4>&iexcl;Seguinos!</h4>\n\n<p>Enterate de las promos y novedades.</p>\n\n<ul>\n\t<li class=\"social-link\" id=\"instagram\"><a href=\"https://www.instagram.com/coto_ar/\"><img alt=\"\" src=\"https://static.cotodigital3.com.ar/sitios/cdigi/static/content/images/nuevositio/footer/icono_instagram.png\" /> </a></li>\n\t<li class=\"social-link\" id=\"facebook\"><a href=\"https://www.facebook.com/coto\"><img alt=\"\" src=\"https://static.cotodigital3.com.ar/sitios/cdigi/static/content/images/nuevositio/footer/icono_facebook.png\" /> </a></li>\n\t<li class=\"social-link\" id=\"twitter\"><a href=\"https://twitter.com/coto_ar\"><img alt=\"\" src=\"https://static.cotodigital3.com.ar/sitios/cdigi/static/content/images/nuevositio/footer/icono_twitter.png\" /> </a></li>\n</ul>\n</div>",
+                  "linkClass": "col-f contacto",
+                  "image_src": "",
+                  "@type": "Footer_HTML",
+                  "name": "Contáctanos",
+                  "endeca:auditInfo": {
+                    "ecr:resourcePath": "content/Footers/Main/Footer",
+                    "ecr:innerPath": "FooterCenter[3]"
+                  }
+                }
+              ],
+              "name": "Footer Section",
+              "endeca:auditInfo": {
+                "ecr:resourcePath": "content/Footers/Main/Footer",
+                "ecr:innerPath": null
+              },
+              "FooterTop": [
+                {
+                  "displayNamePropertyAlias": "displayName",
+                  "isFooter": true,
+                  "@type": "Footer_Suscription",
+                  "name": "Footer_Suscription",
+                  "endeca:auditInfo": {
+                    "ecr:resourcePath": "content/Footers/Main/Footer",
+                    "ecr:innerPath": "FooterTop[0]"
+                  }
+                }
+              ]
+            }
+          ],
+          "@type": "Footer_Slot",
+          "name": "Footer_Slot",
+          "endeca:auditInfo": {
+            "ecr:resourcePath": "content/NuevoSitio/Productos/Producto Sin Visitados",
+            "ecr:innerPath": "Footer[0]"
+          },
+          "contentPaths": [
+            "/content/Footers/Main"
+          ],
+          "ruleLimit": "1",
+          "templateIds": []
+        }
+      ]
+    }
+  ],
+  "@type": "PageSlot",
+  "atg:currentSiteProductionURL": "/sitios/cdigi",
+  "endeca:contentPath": "/productos",
+  "contentPaths": [
+    "/content/NuevoSitio/Productos"
+  ],
+  "canonicalLink": {
+    "recordState": "/agua-sin-gas-mineral-villavicencio-2000c/_/R-00574450-00574450-200",
+    "contentPath": "/productos",
+    "@class": "com.endeca.infront.cartridge.model.RecordAction",
+    "label": "",
+    "siteRootPath": "/pages",
+    "siteState": {
+      "@class": "com.endeca.infront.site.model.SiteState",
+      "contentPath": "/productos/agua-sin-gas-mineral-villavicencio-2000c-/_/R-00574450-00574450-200",
+      "matchedUrlPattern": null,
+      "properties": {},
+      "siteDefinition": {
+        "@class": "com.endeca.infront.site.model.SiteDefinition",
+        "displayName": "Coto Digital (Integral)",
+        "filterStateConfiguration": null,
+        "id": "/cdigi",
+        "patterns": [
+          "/cdigi"
+        ],
+        "urlPattern": "/cdigi"
+      },
+      "siteId": "/cdigi",
+      "validSite": true
+    }
+  },
+  "ruleLimit": "1",
+  "templateIds": [],
+  "templateTypes": [
+    "Page"
+  ],
+  "endeca:siteState": {
+    "@class": "com.endeca.infront.site.model.SiteState",
+    "contentPath": "/productos/agua-sin-gas-mineral-villavicencio-2000c-/_/R-00574450-00574450-200",
+    "matchedUrlPattern": null,
+    "properties": {},
+    "siteDefinition": {
+      "@class": "com.endeca.infront.site.model.SiteDefinition",
+      "displayName": "Coto Digital (Integral)",
+      "filterStateConfiguration": null,
+      "id": "/cdigi",
+      "patterns": [
+        "/cdigi"
+      ],
+      "urlPattern": "/cdigi"
+    },
+    "siteId": "/cdigi",
+    "validSite": true
+  },
+  "name": "Static Page Slot",
+  "endeca:auditInfo": {
+    "ecr:resourcePath": "/pages/cdigi/productos",
+    "ecr:innerPath": null
+  },
+  "endeca:siteRootPath": "/pages"
+}

@@ -1,0 +1,68 @@
+{
+  "request": {
+    "section": "Products",
+    "num_results": 5,
+    "origin_referrer": "/productos/agua-sin-gas-mineral-villavicencio-2000c-/_/R-00574450-00574450-200",
+    "features": {
+      "query_items": true,
+      "a_a_test": true,
+      "auto_generated_refined_query_rules": true,
+      "manual_searchandizing": true,
+      "personalization": true,
+      "filter_items": true,
+      "use_reranker_service_for_search": false,
+      "use_reranker_service_for_browse": false,
+      "use_reranker_service_for_all": false,
+      "custom_autosuggest_ui": false,
+      "disable_test_only_global_rules_search": false,
+      "disable_test_only_global_rules_browse": false,
+      "use_enriched_attributes_as_fuzzy_searchable": false,
+      "use_ces_blending": false,
+      "reranker_transformations_browse": false,
+      "recommendations_merge_allowlist_rules": false,
+      "refined_tag_rules": true,
+      "use_llm_label_sort": false,
+      "variation_selection": false,
+      "reranker_transformations_search": false,
+      "reranker_transformations_autocomplete": false,
+      "disable_test_only_tag_rules": false
+    },
+    "feature_variants": {
+      "query_items": "query_items_ctr_and_l2r",
+      "a_a_test": null,
+      "auto_generated_refined_query_rules": "default_rules",
+      "manual_searchandizing": null,
+      "personalization": "default_personalization",
+      "filter_items": "filter_items_w_atcs_and_purchases",
+      "use_reranker_service_for_search": null,
+      "use_reranker_service_for_browse": null,
+      "use_reranker_service_for_all": null,
+      "custom_autosuggest_ui": null,
+      "disable_test_only_global_rules_search": null,
+      "disable_test_only_global_rules_browse": null,
+      "use_enriched_attributes_as_fuzzy_searchable": null,
+      "use_ces_blending": null,
+      "reranker_transformations_browse": null,
+      "recommendations_merge_allowlist_rules": null,
+      "refined_tag_rules": null,
+      "use_llm_label_sort": null,
+      "variation_selection": null,
+      "reranker_transformations_search": null,
+      "reranker_transformations_autocomplete": null,
+      "disable_test_only_tag_rules": null
+    },
+    "pod_id": "recently-viewed-home-semestre-1"
+  },
+  "result_id": "33f2c18b-35db-4a93-907c-b5ef12d5d287",
+  "response": {
+    "results": [],
+    "total_num_results": 0,
+    "pod": {
+      "id": "recently-viewed-home-semestre-1",
+      "display_name": "Tus elegidos y sugerencias",
+      "channels": [
+        "site"
+      ]
+    }
+  }
+}

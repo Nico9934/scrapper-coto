@@ -1,0 +1,111 @@
+{
+  "codigoError": "0",
+  "productoDetalle": [
+    {
+      "nombre": "habilitaConfetti",
+      "formulario": "SORTEO",
+      "valor": "0"
+    },
+    {
+      "nombre": "CHANCESCOMUNIDAD",
+      "formulario": "SORTEO",
+      "valor": "1"
+    },
+    {
+      "nombre": "WEB_HTML",
+      "formulario": "SORTEO",
+      "valor": "<div> <div style=\"text-align: center; font-family: Open Sans, sans-serif;\"> <img style=\"border-radius: 10px; width: 100%;\" src=\"https://static.cotodigital3.com.ar/sitios/cdigi/static/content/images/cdigi/ofertas/cartridge/sorteo-25.png\" alt=\"\"> <h3 style=\"font-size: 1.5em; margin: 10px 0 0 0;\">¡Felicidades!</h3> <p>Sumaste <span style=\"font-weight: bold;\">{{chances}} chances</span> para participar en el sorteo.</p> <p>¡Hay más de $300.000.000 en premios!</p> <p style=\"margin: 0\">Aquí está el detalle de tus chances:</p> <table style=\"margin: 0 auto; width: 85%; border-spacing: 0 2px;\"> <tr style=\"background-color: rgb(230, 230, 230);\"> <td style=\"text-align: start; padding: 10px;\">Por tu compra</td> <td style=\"text-align: end; padding: 10px;\">{{chancesMonto}}</td> </tr> <tr style=\"background-color: rgb(230, 230, 230);\"> <td style=\"text-align: start; padding: 10px;\">Triplicás por Canal Coto Digital</td> <td style=\"text-align: end; padding: 10px;\">{{chancesMonto x 2}}</td> </tr> </table> <p style=\"text-align: end; color: red; margin-right: 2rem;\">¡Total de chances {{chances}}!</p> <p style=\"margin: 0;\">Solo falta que confirmes tu participación.</p> <p style=\"margin: 0;\">¡Que tengas mucha suerte!</p> </div> </div>"
+    },
+    {
+      "nombre": "SUCURSALES_NO_PARTICIPANTES",
+      "formulario": "SORTEO",
+      "valor": "185;209"
+    },
+    {
+      "nombre": "LEGAL",
+      "formulario": "SORTEO",
+      "valor": "http://www.coto.com.ar/Sorteo/legales.html"
+    },
+    {
+      "nombre": "urlVideo",
+      "formulario": "SORTEO",
+      "valor": "https://www.cotodigital.com.ar/sitios/cdigi/assets/videos/720x406.mp4"
+    },
+    {
+      "nombre": "MINIMOSORTEO",
+      "formulario": "SORTEO",
+      "valor": "5000"
+    },
+    {
+      "nombre": "duracionConfetti",
+      "formulario": "SORTEO",
+      "valor": "1000"
+    },
+    {
+      "nombre": "SORTEODESDE",
+      "formulario": "SORTEO",
+      "valor": "20250925"
+    },
+    {
+      "nombre": "CHANCESDIGITAL",
+      "formulario": "SORTEO",
+      "valor": "3"
+    },
+    {
+      "nombre": "IMAGEN_MOBILE",
+      "formulario": "SORTEO",
+      "valor": "https://static.cotodigital3.com.ar/sitios/cdigi/static/content/images/cvirtual/sorteo/sorteo-app-v6.png"
+    },
+    {
+      "nombre": "idVideoYoutube",
+      "formulario": "SORTEO",
+      "valor": "dz9OpkMsODg"
+    },
+    {
+      "nombre": "PENAL_PARTICIPA",
+      "formulario": "SORTEO",
+      "valor": "0"
+    },
+    {
+      "nombre": "ORDENCOMPRA",
+      "formulario": "SORTEO",
+      "valor": "150000"
+    },
+    {
+      "nombre": "USUARIOS_TESTING",
+      "formulario": "SORTEO",
+      "valor": "0"
+    },
+    {
+      "nombre": "PREMIOS",
+      "formulario": "SORTEO",
+      "valor": "300.000.000"
+    },
+    {
+      "nombre": "SORTEOHASTA",
+      "formulario": "SORTEO",
+      "valor": "20251104"
+    },
+    {
+      "nombre": "HAY_SORTEO",
+      "formulario": "SORTEO",
+      "valor": "0"
+    },
+    {
+      "nombre": "COD_ARTICULOS_CHANCES_EXTRAS",
+      "formulario": "SORTEO",
+      "valor": "374613"
+    },
+    {
+      "nombre": "habilitaVideo",
+      "formulario": "SORTEO",
+      "valor": "0"
+    },
+    {
+      "nombre": "ID_SORTEO",
+      "formulario": "SORTEO",
+      "valor": "9"
+    }
+  ],
+  "mensajeError": "Listado de paràmetros"
+}

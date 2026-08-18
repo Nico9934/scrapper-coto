@@ -1,0 +1,8 @@
+{
+  "codigoError": "2",
+  "error": {
+    "localizedMessage": "atg.service.actor.Resources->Atencion: Debe estar logueado para acceder a este recurso (cvActor -> getServicioDisponibleUnDia",
+    "messageCode": "USER_NOT_AUTHENTICATED"
+  },
+  "mensajeError": "Debe estar logueado para acceder a este recurso"
+}

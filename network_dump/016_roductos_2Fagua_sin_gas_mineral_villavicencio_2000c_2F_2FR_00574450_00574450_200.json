@@ -1,0 +1,2806 @@
+{
+  "request": {
+    "section": "Products",
+    "num_results": 5,
+    "origin_referrer": "/productos/agua-sin-gas-mineral-villavicencio-2000c-/_/R-00574450-00574450-200",
+    "features": {
+      "query_items": true,
+      "a_a_test": true,
+      "auto_generated_refined_query_rules": true,
+      "manual_searchandizing": true,
+      "personalization": true,
+      "filter_items": true,
+      "use_reranker_service_for_search": false,
+      "use_reranker_service_for_browse": false,
+      "use_reranker_service_for_all": false,
+      "custom_autosuggest_ui": false,
+      "disable_test_only_global_rules_search": false,
+      "disable_test_only_global_rules_browse": false,
+      "use_enriched_attributes_as_fuzzy_searchable": false,
+      "disable_test_only_tag_rules": false,
+      "reranker_transformations_search": false,
+      "refined_tag_rules": true,
+      "reranker_transformations_browse": false,
+      "use_ces_blending": false,
+      "use_llm_label_sort": false,
+      "recommendations_merge_allowlist_rules": false,
+      "reranker_transformations_autocomplete": false,
+      "variation_selection": false
+    },
+    "feature_variants": {
+      "query_items": "query_items_ctr_and_l2r",
+      "a_a_test": null,
+      "auto_generated_refined_query_rules": "default_rules",
+      "manual_searchandizing": null,
+      "personalization": "default_personalization",
+      "filter_items": "filter_items_w_atcs_and_purchases",
+      "use_reranker_service_for_search": null,
+      "use_reranker_service_for_browse": null,
+      "use_reranker_service_for_all": null,
+      "custom_autosuggest_ui": null,
+      "disable_test_only_global_rules_search": null,
+      "disable_test_only_global_rules_browse": null,
+      "use_enriched_attributes_as_fuzzy_searchable": null,
+      "disable_test_only_tag_rules": null,
+      "reranker_transformations_search": null,
+      "refined_tag_rules": null,
+      "reranker_transformations_browse": null,
+      "use_ces_blending": null,
+      "use_llm_label_sort": null,
+      "recommendations_merge_allowlist_rules": null,
+      "reranker_transformations_autocomplete": null,
+      "variation_selection": null
+    },
+    "pod_id": "mas-vendidos-autocomplete-semestre-1"
+  },
+  "result_id": "767ad45d-8039-4530-b516-b4a0ee305f1c",
+  "response": {
+    "results": [
+      {
+        "data": {
+          "id": "prod00508911",
+          "url": "_/R-00508911-00508911-200",
+          "price": [
+            {
+              "id": "pl219_00508911",
+              "store": "219",
+              "listPrice": 2999,
+              "priceList": "priceList219",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl188_00508911",
+              "store": "188",
+              "listPrice": 2999,
+              "priceList": "priceList188",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl160_00508911",
+              "store": "160",
+              "listPrice": 2999,
+              "priceList": "priceList160",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl209_00508911",
+              "store": "209",
+              "listPrice": 2999,
+              "priceList": "priceList209",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl200_00508911",
+              "store": "200",
+              "listPrice": 2999,
+              "priceList": "priceList200",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl092_00508911",
+              "store": "092",
+              "listPrice": 2999,
+              "priceList": "priceList092",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl061_00508911",
+              "store": "061",
+              "listPrice": 2865,
+              "priceList": "priceList061",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2865,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl238_00508911",
+              "store": "238",
+              "listPrice": 2999,
+              "priceList": "priceList238",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl189_00508911",
+              "store": "189",
+              "listPrice": 2999,
+              "priceList": "priceList189",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl091_00508911",
+              "store": "091",
+              "listPrice": 2999,
+              "priceList": "priceList091",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl182_00508911",
+              "store": "182",
+              "listPrice": 2999,
+              "priceList": "priceList182",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl064_00508911",
+              "store": "064",
+              "listPrice": 2999,
+              "priceList": "priceList064",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl129_00508911",
+              "store": "129",
+              "listPrice": 2999,
+              "priceList": "priceList129",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl197_00508911",
+              "store": "197",
+              "listPrice": 2999,
+              "priceList": "priceList197",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl220_00508911",
+              "store": "220",
+              "listPrice": 2999,
+              "priceList": "priceList220",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl204_00508911",
+              "store": "204",
+              "listPrice": 2999,
+              "priceList": "priceList204",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl185_00508911",
+              "store": "185",
+              "listPrice": 2999,
+              "priceList": "priceList185",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl215_00508911",
+              "store": "215",
+              "listPrice": 2999,
+              "priceList": "priceList215",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl178_00508911",
+              "store": "178",
+              "listPrice": 2999,
+              "priceList": "priceList178",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl109_00508911",
+              "store": "109",
+              "listPrice": 2999,
+              "priceList": "priceList109",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl184_00508911",
+              "store": "184",
+              "listPrice": 2999,
+              "priceList": "priceList184",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl060_00508911",
+              "store": "060",
+              "listPrice": 2469,
+              "priceList": "priceList060",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2469,
+              "priceWithoutTax": 2040.5
+            },
+            {
+              "id": "pl131_00508911",
+              "store": "131",
+              "listPrice": 2999,
+              "priceList": "priceList131",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl065_00508911",
+              "store": "065",
+              "listPrice": 2999,
+              "priceList": "priceList065",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl090_00508911",
+              "store": "090",
+              "listPrice": 2999,
+              "priceList": "priceList090",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl085_00508911",
+              "store": "085",
+              "listPrice": 2999,
+              "priceList": "priceList085",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl107_00508911",
+              "store": "107",
+              "listPrice": 2999,
+              "priceList": "priceList107",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl075_00508911",
+              "store": "075",
+              "listPrice": 2999,
+              "priceList": "priceList075",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl056_00508911",
+              "store": "056",
+              "listPrice": 2999,
+              "priceList": "priceList056",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl165_00508911",
+              "store": "165",
+              "listPrice": 2999,
+              "priceList": "priceList165",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl181_00508911",
+              "store": "181",
+              "listPrice": 2999,
+              "priceList": "priceList181",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl063_00508911",
+              "store": "063",
+              "listPrice": 2999,
+              "priceList": "priceList063",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl078_00508911",
+              "store": "078",
+              "listPrice": 2999,
+              "priceList": "priceList078",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            }
+          ],
+          "sku_id": "sku00508911",
+          "sku_plu": 508911,
+          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00508900/00508911.jpg",
+          "discounts": [
+            {
+              "id": "36775941",
+              "comments": "No acumulable con otras promos",
+              "takingText": null,
+              "discountText": "35%Dto",
+              "regularPrice": null,
+              "discountImage": null,
+              "discountPrice": "$1949.05",
+              "regularPriceText": "Precio Contado: $2999"
+            }
+          ],
+          "sale_type": [
+            "Hasta 40% DTO!!",
+            "Todas las Ofertas"
+          ],
+          "product_brand": "LA SERENISIMA",
+          "product_is_noa": 0,
+          "product_format": "Litro",
+          "sku_description": "Leche Protein La Serenisima 1L",
+          "product_main_ean": 7790742358608,
+          "sku_display_name": "Leche Protein La Serenisima 1L",
+          "product_weighable": 0,
+          "store_availability": [
+            "056",
+            "063",
+            "064",
+            "065",
+            "075",
+            "078",
+            "085",
+            "090",
+            "091",
+            "092",
+            "107",
+            "109",
+            "129",
+            "131",
+            "160",
+            "165",
+            "178",
+            "181",
+            "182",
+            "184",
+            "185",
+            "188",
+            "189",
+            "197",
+            "200",
+            "204",
+            "209",
+            "215",
+            "219",
+            "220",
+            "238"
+          ],
+          "product_list_price": 2999,
+          "product_quantity_step": 0,
+          "product_unit_of_measure": "UNI",
+          "product_format_quantity": 1,
+          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00508900/00508911.jpg",
+          "product_minimum_quantity": 0,
+          "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00508900/00508911.jpg",
+          "discounts_payment_methods": [
+            {
+              "id": "79539642",
+              "comentarios": "",
+              "precioCuota": "$1949.05",
+              "cantidadCuotas": "1",
+              "imagenDescuento": "/content/images/cdigi/ofertas/pagando-con-todas-tarjetas.png"
+            }
+          ],
+          "groups": [
+            {
+              "group_id": "catv00003266",
+              "display_name": "Leches",
+              "path": "/categoria/catv00001255/catv00001295",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001255",
+                  "display_name": "Frescos"
+                },
+                {
+                  "id": "catv00001295",
+                  "display_name": "Lácteos"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00004110",
+              "display_name": "Leches Descremadas",
+              "path": "/categoria/catv00001255/catv00001295/catv00003266/catv00003281",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001255",
+                  "display_name": "Frescos"
+                },
+                {
+                  "id": "catv00001295",
+                  "display_name": "Lácteos"
+                },
+                {
+                  "id": "catv00003266",
+                  "display_name": "Leches"
+                },
+                {
+                  "id": "catv00003281",
+                  "display_name": "Leches Larga Vida"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001255",
+              "display_name": "Frescos",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00003281",
+              "display_name": "Leches Larga Vida",
+              "path": "/categoria/catv00001255/catv00001295/catv00003266",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001255",
+                  "display_name": "Frescos"
+                },
+                {
+                  "id": "catv00001295",
+                  "display_name": "Lácteos"
+                },
+                {
+                  "id": "catv00003266",
+                  "display_name": "Leches"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001295",
+              "display_name": "Lácteos",
+              "path": "/categoria/catv00001255",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001255",
+                  "display_name": "Frescos"
+                }
+              ]
+            }
+          ]
+        },
+        "value": "Leche Protein La Serenisima 1L",
+        "is_slotted": false,
+        "labels": {},
+        "strategy": {
+          "id": "bestsellers",
+          "type": "purchase_cnt_14d_w_fallbacks"
+        },
+        "matched_terms": []
+      },
+      {
+        "data": {
+          "id": "prod00011973",
+          "url": "_/R-00011973-00011973-200",
+          "price": [
+            {
+              "id": "pl091_00011973",
+              "store": "091",
+              "listPrice": 2399,
+              "priceList": "priceList091",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2399,
+              "priceWithoutTax": 1982.64
+            },
+            {
+              "id": "pl219_00011973",
+              "store": "219",
+              "listPrice": 2399,
+              "priceList": "priceList219",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2399,
+              "priceWithoutTax": 1982.64
+            },
+            {
+              "id": "pl061_00011973",
+              "store": "061",
+              "listPrice": 2199,
+              "priceList": "priceList061",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2199,
+              "priceWithoutTax": 1982.64
+            },
+            {
+              "id": "pl060_00011973",
+              "store": "060",
+              "listPrice": 1390,
+              "priceList": "priceList060",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 1390,
+              "priceWithoutTax": 1148.76
+            },
+            {
+              "id": "pl238_00011973",
+              "store": "238",
+              "listPrice": 2399,
+              "priceList": "priceList238",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2399,
+              "priceWithoutTax": 1982.64
+            },
+            {
+              "id": "pl085_00011973",
+              "store": "085",
+              "listPrice": 2399,
+              "priceList": "priceList085",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2399,
+              "priceWithoutTax": 1982.64
+            },
+            {
+              "id": "pl182_00011973",
+              "store": "182",
+              "listPrice": 2399,
+              "priceList": "priceList182",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2399,
+              "priceWithoutTax": 1982.64
+            },
+            {
+              "id": "pl178_00011973",
+              "store": "178",
+              "listPrice": 2399,
+              "priceList": "priceList178",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2399,
+              "priceWithoutTax": 1982.64
+            },
+            {
+              "id": "pl204_00011973",
+              "store": "204",
+              "listPrice": 2399,
+              "priceList": "priceList204",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2399,
+              "priceWithoutTax": 1982.64
+            },
+            {
+              "id": "pl131_00011973",
+              "store": "131",
+              "listPrice": 2399,
+              "priceList": "priceList131",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2399,
+              "priceWithoutTax": 1982.64
+            },
+            {
+              "id": "pl220_00011973",
+              "store": "220",
+              "listPrice": 2399,
+              "priceList": "priceList220",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2399,
+              "priceWithoutTax": 1982.64
+            },
+            {
+              "id": "pl056_00011973",
+              "store": "056",
+              "listPrice": 2399,
+              "priceList": "priceList056",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2399,
+              "priceWithoutTax": 1982.64
+            },
+            {
+              "id": "pl063_00011973",
+              "store": "063",
+              "listPrice": 2399,
+              "priceList": "priceList063",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2399,
+              "priceWithoutTax": 1982.64
+            },
+            {
+              "id": "pl209_00011973",
+              "store": "209",
+              "listPrice": 2399,
+              "priceList": "priceList209",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2399,
+              "priceWithoutTax": 1982.64
+            },
+            {
+              "id": "pl075_00011973",
+              "store": "075",
+              "listPrice": 2399,
+              "priceList": "priceList075",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2399,
+              "priceWithoutTax": 1982.64
+            },
+            {
+              "id": "pl064_00011973",
+              "store": "064",
+              "listPrice": 2399,
+              "priceList": "priceList064",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2399,
+              "priceWithoutTax": 1982.64
+            },
+            {
+              "id": "pl189_00011973",
+              "store": "189",
+              "listPrice": 2399,
+              "priceList": "priceList189",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2399,
+              "priceWithoutTax": 1982.64
+            },
+            {
+              "id": "pl197_00011973",
+              "store": "197",
+              "listPrice": 2399,
+              "priceList": "priceList197",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2399,
+              "priceWithoutTax": 1982.64
+            },
+            {
+              "id": "pl215_00011973",
+              "store": "215",
+              "listPrice": 2399,
+              "priceList": "priceList215",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2399,
+              "priceWithoutTax": 1982.64
+            },
+            {
+              "id": "pl109_00011973",
+              "store": "109",
+              "listPrice": 2399,
+              "priceList": "priceList109",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2399,
+              "priceWithoutTax": 1982.64
+            },
+            {
+              "id": "pl185_00011973",
+              "store": "185",
+              "listPrice": 2399,
+              "priceList": "priceList185",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2399,
+              "priceWithoutTax": 1982.64
+            },
+            {
+              "id": "pl710_00011973",
+              "store": "710",
+              "listPrice": 2299,
+              "priceList": "priceList710",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2299,
+              "priceWithoutTax": null
+            },
+            {
+              "id": "pl181_00011973",
+              "store": "181",
+              "listPrice": 2399,
+              "priceList": "priceList181",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2399,
+              "priceWithoutTax": 1982.64
+            },
+            {
+              "id": "pl184_00011973",
+              "store": "184",
+              "listPrice": 2399,
+              "priceList": "priceList184",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2399,
+              "priceWithoutTax": 1982.64
+            },
+            {
+              "id": "pl165_00011973",
+              "store": "165",
+              "listPrice": 2399,
+              "priceList": "priceList165",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2399,
+              "priceWithoutTax": 1982.64
+            },
+            {
+              "id": "pl107_00011973",
+              "store": "107",
+              "listPrice": 2399,
+              "priceList": "priceList107",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2399,
+              "priceWithoutTax": 1982.64
+            },
+            {
+              "id": "pl129_00011973",
+              "store": "129",
+              "listPrice": 2399,
+              "priceList": "priceList129",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2399,
+              "priceWithoutTax": 1982.64
+            },
+            {
+              "id": "pl133_00011973",
+              "store": "133",
+              "listPrice": 1389,
+              "priceList": "priceList133",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 21.39,
+              "priceWithoutTax": null
+            },
+            {
+              "id": "pl160_00011973",
+              "store": "160",
+              "listPrice": 2399,
+              "priceList": "priceList160",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2399,
+              "priceWithoutTax": 1982.64
+            },
+            {
+              "id": "pl078_00011973",
+              "store": "078",
+              "listPrice": 2399,
+              "priceList": "priceList078",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2399,
+              "priceWithoutTax": 1982.64
+            },
+            {
+              "id": "pl090_00011973",
+              "store": "090",
+              "listPrice": 2399,
+              "priceList": "priceList090",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2399,
+              "priceWithoutTax": 1982.64
+            },
+            {
+              "id": "pl188_00011973",
+              "store": "188",
+              "listPrice": 2399,
+              "priceList": "priceList188",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2399,
+              "priceWithoutTax": 1982.64
+            },
+            {
+              "id": "pl065_00011973",
+              "store": "065",
+              "listPrice": 2399,
+              "priceList": "priceList065",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2399,
+              "priceWithoutTax": 1982.64
+            },
+            {
+              "id": "pl092_00011973",
+              "store": "092",
+              "listPrice": 2399,
+              "priceList": "priceList092",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2399,
+              "priceWithoutTax": 1982.64
+            },
+            {
+              "id": "pl200_00011973",
+              "store": "200",
+              "listPrice": 2399,
+              "priceList": "priceList200",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2399,
+              "priceWithoutTax": 1982.64
+            }
+          ],
+          "sku_id": "sku00011973",
+          "sku_plu": 11973,
+          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00011900/00011973.jpg",
+          "sale_type": [
+            "2da Unid 50% DTO!!",
+            "Todas las Ofertas"
+          ],
+          "discounts": [
+            {
+              "id": "36766570",
+              "comments": "No acumulable con otras promos",
+              "takingText": "Llevando 2",
+              "discountText": "50% 2da",
+              "regularPrice": null,
+              "discountImage": null,
+              "discountPrice": "$1799.25",
+              "regularPriceText": "Precio Contado: $2399"
+            }
+          ],
+          "product_brand": "COTO",
+          "product_is_noa": 0,
+          "product_format": "Litro",
+          "sku_description": "Leche Larga Vida Parcialmente Descremada COTO 1l",
+          "product_main_ean": 7798039600041,
+          "sku_display_name": "Leche Larga Vida Parcialmente Descremada COTO 1l",
+          "product_weighable": 0,
+          "store_availability": [
+            "056",
+            "063",
+            "064",
+            "065",
+            "075",
+            "078",
+            "085",
+            "090",
+            "091",
+            "092",
+            "107",
+            "109",
+            "129",
+            "131",
+            "160",
+            "165",
+            "178",
+            "181",
+            "182",
+            "184",
+            "185",
+            "188",
+            "189",
+            "197",
+            "200",
+            "204",
+            "209",
+            "215",
+            "219",
+            "220",
+            "238",
+            "710"
+          ],
+          "product_list_price": 2399,
+          "product_quantity_step": 0,
+          "product_unit_of_measure": "UNI",
+          "product_format_quantity": 1,
+          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00011900/00011973.jpg",
+          "product_minimum_quantity": 0,
+          "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00011900/00011973.jpg",
+          "discounts_payment_methods": [
+            {
+              "id": "79522996",
+              "comentarios": "",
+              "precioCuota": "$1799.25",
+              "cantidadCuotas": "1",
+              "imagenDescuento": "/content/images/cdigi/ofertas/pagando-con-todas-tarjetas.png"
+            }
+          ],
+          "groups": [
+            {
+              "group_id": "catv00003266",
+              "display_name": "Leches",
+              "path": "/categoria/catv00001255/catv00001295",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001255",
+                  "display_name": "Frescos"
+                },
+                {
+                  "id": "catv00001295",
+                  "display_name": "Lácteos"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00004110",
+              "display_name": "Leches Descremadas",
+              "path": "/categoria/catv00001255/catv00001295/catv00003266/catv00003281",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001255",
+                  "display_name": "Frescos"
+                },
+                {
+                  "id": "catv00001295",
+                  "display_name": "Lácteos"
+                },
+                {
+                  "id": "catv00003266",
+                  "display_name": "Leches"
+                },
+                {
+                  "id": "catv00003281",
+                  "display_name": "Leches Larga Vida"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001255",
+              "display_name": "Frescos",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00003281",
+              "display_name": "Leches Larga Vida",
+              "path": "/categoria/catv00001255/catv00001295/catv00003266",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001255",
+                  "display_name": "Frescos"
+                },
+                {
+                  "id": "catv00001295",
+                  "display_name": "Lácteos"
+                },
+                {
+                  "id": "catv00003266",
+                  "display_name": "Leches"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001295",
+              "display_name": "Lácteos",
+              "path": "/categoria/catv00001255",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001255",
+                  "display_name": "Frescos"
+                }
+              ]
+            }
+          ]
+        },
+        "value": "Leche Larga Vida Parcialmente Descremada COTO 1l",
+        "is_slotted": false,
+        "labels": {},
+        "strategy": {
+          "id": "bestsellers",
+          "type": "purchase_cnt_14d_w_fallbacks"
+        },
+        "matched_terms": []
+      },
+      {
+        "data": {
+          "id": "prod00257444",
+          "url": "_/R-00257444-00257444-200",
+          "price": [
+            {
+              "id": "pl219_00257444",
+              "store": "219",
+              "listPrice": 2620,
+              "priceList": "priceList219",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            },
+            {
+              "id": "pl056_00257444",
+              "store": "056",
+              "listPrice": 2620,
+              "priceList": "priceList056",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            },
+            {
+              "id": "pl238_00257444",
+              "store": "238",
+              "listPrice": 2620,
+              "priceList": "priceList238",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            },
+            {
+              "id": "pl061_00257444",
+              "store": "061",
+              "listPrice": 2620,
+              "priceList": "priceList061",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            },
+            {
+              "id": "pl182_00257444",
+              "store": "182",
+              "listPrice": 2620,
+              "priceList": "priceList182",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            },
+            {
+              "id": "pl085_00257444",
+              "store": "085",
+              "listPrice": 2620,
+              "priceList": "priceList085",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            },
+            {
+              "id": "pl060_00257444",
+              "store": "060",
+              "listPrice": 2199,
+              "priceList": "priceList060",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2199,
+              "priceWithoutTax": 1817.36
+            },
+            {
+              "id": "pl209_00257444",
+              "store": "209",
+              "listPrice": 2620,
+              "priceList": "priceList209",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            },
+            {
+              "id": "pl063_00257444",
+              "store": "063",
+              "listPrice": 2620,
+              "priceList": "priceList063",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            },
+            {
+              "id": "pl075_00257444",
+              "store": "075",
+              "listPrice": 2620,
+              "priceList": "priceList075",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            },
+            {
+              "id": "pl189_00257444",
+              "store": "189",
+              "listPrice": 2620,
+              "priceList": "priceList189",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            },
+            {
+              "id": "pl064_00257444",
+              "store": "064",
+              "listPrice": 2620,
+              "priceList": "priceList064",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            },
+            {
+              "id": "pl204_00257444",
+              "store": "204",
+              "listPrice": 2620,
+              "priceList": "priceList204",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            },
+            {
+              "id": "pl197_00257444",
+              "store": "197",
+              "listPrice": 2620,
+              "priceList": "priceList197",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            },
+            {
+              "id": "pl178_00257444",
+              "store": "178",
+              "listPrice": 2620,
+              "priceList": "priceList178",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            },
+            {
+              "id": "pl215_00257444",
+              "store": "215",
+              "listPrice": 2620,
+              "priceList": "priceList215",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            },
+            {
+              "id": "pl109_00257444",
+              "store": "109",
+              "listPrice": 2620,
+              "priceList": "priceList109",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            },
+            {
+              "id": "pl185_00257444",
+              "store": "185",
+              "listPrice": 2620,
+              "priceList": "priceList185",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            },
+            {
+              "id": "pl220_00257444",
+              "store": "220",
+              "listPrice": 2620,
+              "priceList": "priceList220",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            },
+            {
+              "id": "pl092_00257444",
+              "store": "092",
+              "listPrice": 2620,
+              "priceList": "priceList092",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            },
+            {
+              "id": "pl181_00257444",
+              "store": "181",
+              "listPrice": 2620,
+              "priceList": "priceList181",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            },
+            {
+              "id": "pl091_00257444",
+              "store": "091",
+              "listPrice": 2620,
+              "priceList": "priceList091",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            },
+            {
+              "id": "pl065_00257444",
+              "store": "065",
+              "listPrice": 2620,
+              "priceList": "priceList065",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            },
+            {
+              "id": "pl200_00257444",
+              "store": "200",
+              "listPrice": 2620,
+              "priceList": "priceList200",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            },
+            {
+              "id": "pl090_00257444",
+              "store": "090",
+              "listPrice": 2620,
+              "priceList": "priceList090",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            },
+            {
+              "id": "pl188_00257444",
+              "store": "188",
+              "listPrice": 2620,
+              "priceList": "priceList188",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            },
+            {
+              "id": "pl131_00257444",
+              "store": "131",
+              "listPrice": 2620,
+              "priceList": "priceList131",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            },
+            {
+              "id": "pl133_00257444",
+              "store": "133",
+              "listPrice": 2385,
+              "priceList": "priceList133",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 17.6,
+              "priceWithoutTax": null
+            },
+            {
+              "id": "pl165_00257444",
+              "store": "165",
+              "listPrice": 2620,
+              "priceList": "priceList165",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            },
+            {
+              "id": "pl184_00257444",
+              "store": "184",
+              "listPrice": 2620,
+              "priceList": "priceList184",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            },
+            {
+              "id": "pl078_00257444",
+              "store": "078",
+              "listPrice": 2620,
+              "priceList": "priceList078",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            },
+            {
+              "id": "pl160_00257444",
+              "store": "160",
+              "listPrice": 2620,
+              "priceList": "priceList160",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            },
+            {
+              "id": "pl107_00257444",
+              "store": "107",
+              "listPrice": 2620,
+              "priceList": "priceList107",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            },
+            {
+              "id": "pl129_00257444",
+              "store": "129",
+              "listPrice": 2620,
+              "priceList": "priceList129",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2620,
+              "priceWithoutTax": 2165.29
+            }
+          ],
+          "sku_id": "sku00257444",
+          "sku_plu": 257444,
+          "sale_type": [
+            "4X3 / 4X2",
+            "Todas las Ofertas"
+          ],
+          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00257400/00257444.jpg",
+          "discounts": [
+            {
+              "id": "36764919",
+              "comments": "No acumulable con otras promos",
+              "takingText": "Llevando 4",
+              "discountText": "4x3",
+              "regularPrice": null,
+              "discountImage": null,
+              "discountPrice": "$1965.00",
+              "regularPriceText": "Precio Contado: $2620"
+            }
+          ],
+          "product_brand": "LAS TRES NIÑAS",
+          "product_format": "Litro",
+          "product_is_noa": 0,
+          "sku_description": "Leche Larga Vida Descremada LAS TRES NIÑAS 1l",
+          "sku_display_name": "Leche Larga Vida Descremada LAS TRES NIÑAS 1l",
+          "product_main_ean": 7798338290035,
+          "product_weighable": 0,
+          "store_availability": [
+            "056",
+            "063",
+            "064",
+            "065",
+            "075",
+            "078",
+            "085",
+            "090",
+            "091",
+            "092",
+            "107",
+            "109",
+            "129",
+            "131",
+            "160",
+            "165",
+            "178",
+            "181",
+            "182",
+            "184",
+            "185",
+            "188",
+            "189",
+            "197",
+            "200",
+            "204",
+            "209",
+            "215",
+            "219",
+            "220",
+            "238"
+          ],
+          "product_list_price": 2620,
+          "product_quantity_step": 0,
+          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00257400/00257444.jpg",
+          "product_unit_of_measure": "UNI",
+          "product_format_quantity": 1,
+          "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00257400/00257444.jpg",
+          "product_minimum_quantity": 0,
+          "discounts_payment_methods": [
+            {
+              "id": "79521384",
+              "comentarios": "",
+              "precioCuota": "$1965",
+              "cantidadCuotas": "1",
+              "imagenDescuento": "/content/images/cdigi/ofertas/pagando-con-todas-tarjetas.png"
+            }
+          ],
+          "groups": [
+            {
+              "group_id": "catv00003281",
+              "display_name": "Leches Larga Vida",
+              "path": "/categoria/catv00001255/catv00001295/catv00003266",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001255",
+                  "display_name": "Frescos"
+                },
+                {
+                  "id": "catv00001295",
+                  "display_name": "Lácteos"
+                },
+                {
+                  "id": "catv00003266",
+                  "display_name": "Leches"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001295",
+              "display_name": "Lácteos",
+              "path": "/categoria/catv00001255",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001255",
+                  "display_name": "Frescos"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00004110",
+              "display_name": "Leches Descremadas",
+              "path": "/categoria/catv00001255/catv00001295/catv00003266/catv00003281",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001255",
+                  "display_name": "Frescos"
+                },
+                {
+                  "id": "catv00001295",
+                  "display_name": "Lácteos"
+                },
+                {
+                  "id": "catv00003266",
+                  "display_name": "Leches"
+                },
+                {
+                  "id": "catv00003281",
+                  "display_name": "Leches Larga Vida"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00003266",
+              "display_name": "Leches",
+              "path": "/categoria/catv00001255/catv00001295",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001255",
+                  "display_name": "Frescos"
+                },
+                {
+                  "id": "catv00001295",
+                  "display_name": "Lácteos"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001255",
+              "display_name": "Frescos",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                }
+              ]
+            }
+          ]
+        },
+        "value": "Leche Larga Vida Descremada LAS TRES NIÑAS 1l",
+        "is_slotted": false,
+        "labels": {},
+        "strategy": {
+          "id": "bestsellers",
+          "type": "purchase_cnt_14d_w_fallbacks"
+        },
+        "matched_terms": []
+      },
+      {
+        "data": {
+          "id": "prod00218834",
+          "url": "_/R-00218834-00218834-200",
+          "price": [
+            {
+              "id": "pl129_00218834",
+              "store": "129",
+              "listPrice": 1567,
+              "priceList": "priceList129",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": 1295.04
+            },
+            {
+              "id": "pl165_00218834",
+              "store": "165",
+              "listPrice": 1567,
+              "priceList": "priceList165",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": 1295.04
+            },
+            {
+              "id": "pl215_00218834",
+              "store": "215",
+              "listPrice": 1567,
+              "priceList": "priceList215",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": 1295.04
+            },
+            {
+              "id": "pl063_00218834",
+              "store": "063",
+              "listPrice": 1567,
+              "priceList": "priceList063",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": 1295.04
+            },
+            {
+              "id": "pl189_00218834",
+              "store": "189",
+              "listPrice": 1567,
+              "priceList": "priceList189",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": 1295.04
+            },
+            {
+              "id": "pl061_00218834",
+              "store": "061",
+              "listPrice": 1499,
+              "priceList": "priceList061",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1499,
+              "priceWithoutTax": 1295.04
+            },
+            {
+              "id": "pl085_00218834",
+              "store": "085",
+              "listPrice": 1567,
+              "priceList": "priceList085",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": 1295.04
+            },
+            {
+              "id": "pl178_00218834",
+              "store": "178",
+              "listPrice": 1567,
+              "priceList": "priceList178",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": 1295.04
+            },
+            {
+              "id": "pl238_00218834",
+              "store": "238",
+              "listPrice": 1567,
+              "priceList": "priceList238",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": 1295.04
+            },
+            {
+              "id": "pl182_00218834",
+              "store": "182",
+              "listPrice": 1567,
+              "priceList": "priceList182",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": 1295.04
+            },
+            {
+              "id": "pl056_00218834",
+              "store": "056",
+              "listPrice": 1567,
+              "priceList": "priceList056",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": 1295.04
+            },
+            {
+              "id": "pl109_00218834",
+              "store": "109",
+              "listPrice": 1567,
+              "priceList": "priceList109",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": 1295.04
+            },
+            {
+              "id": "pl209_00218834",
+              "store": "209",
+              "listPrice": 1567,
+              "priceList": "priceList209",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": 1295.04
+            },
+            {
+              "id": "pl064_00218834",
+              "store": "064",
+              "listPrice": 1567,
+              "priceList": "priceList064",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": 1295.04
+            },
+            {
+              "id": "pl075_00218834",
+              "store": "075",
+              "listPrice": 1567,
+              "priceList": "priceList075",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": 1295.04
+            },
+            {
+              "id": "pl185_00218834",
+              "store": "185",
+              "listPrice": 1567,
+              "priceList": "priceList185",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": 1295.04
+            },
+            {
+              "id": "pl204_00218834",
+              "store": "204",
+              "listPrice": 1567,
+              "priceList": "priceList204",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": 1295.04
+            },
+            {
+              "id": "pl060_00218834",
+              "store": "060",
+              "listPrice": 1225,
+              "priceList": "priceList060",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1225,
+              "priceWithoutTax": 1012.4
+            },
+            {
+              "id": "pl197_00218834",
+              "store": "197",
+              "listPrice": 1567,
+              "priceList": "priceList197",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": 1295.04
+            },
+            {
+              "id": "pl220_00218834",
+              "store": "220",
+              "listPrice": 1567,
+              "priceList": "priceList220",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": 1295.04
+            },
+            {
+              "id": "pl710_00218834",
+              "store": "710",
+              "listPrice": 1567,
+              "priceList": "priceList710",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": null
+            },
+            {
+              "id": "pl188_00218834",
+              "store": "188",
+              "listPrice": 1567,
+              "priceList": "priceList188",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": 1295.04
+            },
+            {
+              "id": "pl091_00218834",
+              "store": "091",
+              "listPrice": 1567,
+              "priceList": "priceList091",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": 1295.04
+            },
+            {
+              "id": "pl160_00218834",
+              "store": "160",
+              "listPrice": 1567,
+              "priceList": "priceList160",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": 1295.04
+            },
+            {
+              "id": "pl181_00218834",
+              "store": "181",
+              "listPrice": 1567,
+              "priceList": "priceList181",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": 1295.04
+            },
+            {
+              "id": "pl131_00218834",
+              "store": "131",
+              "listPrice": 1567,
+              "priceList": "priceList131",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": 1295.04
+            },
+            {
+              "id": "pl219_00218834",
+              "store": "219",
+              "listPrice": 1567,
+              "priceList": "priceList219",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": 1295.04
+            },
+            {
+              "id": "pl065_00218834",
+              "store": "065",
+              "listPrice": 1567,
+              "priceList": "priceList065",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": 1295.04
+            },
+            {
+              "id": "pl200_00218834",
+              "store": "200",
+              "listPrice": 1567,
+              "priceList": "priceList200",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": 1295.04
+            },
+            {
+              "id": "pl090_00218834",
+              "store": "090",
+              "listPrice": 1567,
+              "priceList": "priceList090",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": 1295.04
+            },
+            {
+              "id": "pl092_00218834",
+              "store": "092",
+              "listPrice": 1567,
+              "priceList": "priceList092",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": 1295.04
+            },
+            {
+              "id": "pl107_00218834",
+              "store": "107",
+              "listPrice": 1567,
+              "priceList": "priceList107",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": 1295.04
+            },
+            {
+              "id": "pl078_00218834",
+              "store": "078",
+              "listPrice": 1567,
+              "priceList": "priceList078",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": 1295.04
+            },
+            {
+              "id": "pl133_00218834",
+              "store": "133",
+              "listPrice": 1420,
+              "priceList": "priceList133",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 18.19,
+              "priceWithoutTax": null
+            },
+            {
+              "id": "pl184_00218834",
+              "store": "184",
+              "listPrice": 1567,
+              "priceList": "priceList184",
+              "saleImage1": null,
+              "saleImage2": "NoAcumulable.png",
+              "saleImage3": null,
+              "formatPrice": 1567,
+              "priceWithoutTax": 1295.04
+            }
+          ],
+          "sku_id": "sku00218834",
+          "sku_plu": 218834,
+          "discounts": [],
+          "sale_type": [],
+          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00218800/00218834.jpg",
+          "product_brand": "LEDESMA",
+          "product_format": "Kilogramo escurrido",
+          "product_is_noa": 0,
+          "sku_description": "Azúcar Superior Real LEDESMA 1kg",
+          "sku_display_name": "Azúcar Superior Real LEDESMA 1kg",
+          "product_main_ean": 7792540250450,
+          "product_weighable": 0,
+          "product_list_price": 1409,
+          "store_availability": [
+            "056",
+            "063",
+            "065",
+            "075",
+            "078",
+            "085",
+            "090",
+            "091",
+            "092",
+            "107",
+            "109",
+            "129",
+            "131",
+            "160",
+            "165",
+            "178",
+            "181",
+            "182",
+            "185",
+            "188",
+            "189",
+            "197",
+            "200",
+            "204",
+            "209",
+            "219",
+            "220",
+            "238",
+            "710"
+          ],
+          "product_quantity_step": 0,
+          "product_unit_of_measure": "UNI",
+          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00218800/00218834.jpg",
+          "product_format_quantity": 1,
+          "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00218800/00218834.jpg",
+          "product_minimum_quantity": 0,
+          "discounts_payment_methods": [],
+          "groups": [
+            {
+              "group_id": "catv00001254",
+              "display_name": "Almacén",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001270",
+              "display_name": "Endulzantes",
+              "path": "/categoria/catv00001254",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001254",
+                  "display_name": "Almacén"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00002784",
+              "display_name": "Azúcar",
+              "path": "/categoria/catv00001254/catv00001270",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001254",
+                  "display_name": "Almacén"
+                },
+                {
+                  "id": "catv00001270",
+                  "display_name": "Endulzantes"
+                }
+              ]
+            }
+          ]
+        },
+        "value": "Azúcar Superior Real LEDESMA 1kg",
+        "is_slotted": false,
+        "labels": {},
+        "strategy": {
+          "id": "bestsellers",
+          "type": "purchase_cnt_14d_w_fallbacks"
+        },
+        "matched_terms": []
+      },
+      {
+        "data": {
+          "id": "prod00490643",
+          "url": "_/R-00490643-00490643-200",
+          "price": [
+            {
+              "id": "pl129_00490643",
+              "store": "129",
+              "listPrice": 2999,
+              "priceList": "priceList129",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl197_00490643",
+              "store": "197",
+              "listPrice": 2999,
+              "priceList": "priceList197",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl204_00490643",
+              "store": "204",
+              "listPrice": 2999,
+              "priceList": "priceList204",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl238_00490643",
+              "store": "238",
+              "listPrice": 2999,
+              "priceList": "priceList238",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl061_00490643",
+              "store": "061",
+              "listPrice": 2865,
+              "priceList": "priceList061",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2865,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl085_00490643",
+              "store": "085",
+              "listPrice": 2999,
+              "priceList": "priceList085",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl182_00490643",
+              "store": "182",
+              "listPrice": 2999,
+              "priceList": "priceList182",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl060_00490643",
+              "store": "060",
+              "listPrice": 2469,
+              "priceList": "priceList060",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2469,
+              "priceWithoutTax": 2040.5
+            },
+            {
+              "id": "pl056_00490643",
+              "store": "056",
+              "listPrice": 2999,
+              "priceList": "priceList056",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl209_00490643",
+              "store": "209",
+              "listPrice": 2999,
+              "priceList": "priceList209",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl063_00490643",
+              "store": "063",
+              "listPrice": 2999,
+              "priceList": "priceList063",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl064_00490643",
+              "store": "064",
+              "listPrice": 2999,
+              "priceList": "priceList064",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl215_00490643",
+              "store": "215",
+              "listPrice": 2999,
+              "priceList": "priceList215",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl189_00490643",
+              "store": "189",
+              "listPrice": 2999,
+              "priceList": "priceList189",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl075_00490643",
+              "store": "075",
+              "listPrice": 2999,
+              "priceList": "priceList075",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl178_00490643",
+              "store": "178",
+              "listPrice": 2999,
+              "priceList": "priceList178",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl107_00490643",
+              "store": "107",
+              "listPrice": 2999,
+              "priceList": "priceList107",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl065_00490643",
+              "store": "065",
+              "listPrice": 2999,
+              "priceList": "priceList065",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl091_00490643",
+              "store": "091",
+              "listPrice": 2999,
+              "priceList": "priceList091",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl092_00490643",
+              "store": "092",
+              "listPrice": 2999,
+              "priceList": "priceList092",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl109_00490643",
+              "store": "109",
+              "listPrice": 2999,
+              "priceList": "priceList109",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl219_00490643",
+              "store": "219",
+              "listPrice": 2999,
+              "priceList": "priceList219",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl131_00490643",
+              "store": "131",
+              "listPrice": 2999,
+              "priceList": "priceList131",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl165_00490643",
+              "store": "165",
+              "listPrice": 2999,
+              "priceList": "priceList165",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl160_00490643",
+              "store": "160",
+              "listPrice": 2999,
+              "priceList": "priceList160",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl200_00490643",
+              "store": "200",
+              "listPrice": 2999,
+              "priceList": "priceList200",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl184_00490643",
+              "store": "184",
+              "listPrice": 2999,
+              "priceList": "priceList184",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl185_00490643",
+              "store": "185",
+              "listPrice": 2999,
+              "priceList": "priceList185",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl181_00490643",
+              "store": "181",
+              "listPrice": 2999,
+              "priceList": "priceList181",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl078_00490643",
+              "store": "078",
+              "listPrice": 2999,
+              "priceList": "priceList078",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl090_00490643",
+              "store": "090",
+              "listPrice": 2999,
+              "priceList": "priceList090",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl220_00490643",
+              "store": "220",
+              "listPrice": 2999,
+              "priceList": "priceList220",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            },
+            {
+              "id": "pl188_00490643",
+              "store": "188",
+              "listPrice": 2999,
+              "priceList": "priceList188",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": null,
+              "formatPrice": 2999,
+              "priceWithoutTax": 2478.51
+            }
+          ],
+          "sku_id": "sku00490643",
+          "sku_plu": 490643,
+          "discounts": [
+            {
+              "id": "36767176",
+              "comments": "No acumulable con otras promos",
+              "takingText": "Llevando 2",
+              "discountText": "50% 2da",
+              "regularPrice": null,
+              "discountImage": null,
+              "discountPrice": "$2249.25",
+              "regularPriceText": "Precio Contado: $2999"
+            }
+          ],
+          "sale_type": [
+            "2da Unid 50% DTO!!",
+            "Todas las Ofertas"
+          ],
+          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00490600/00490643.jpg",
+          "product_brand": "LA SERENISIMA",
+          "product_format": "Litro",
+          "product_is_noa": 0,
+          "sku_description": "Leche UAT Zero lactosa La Serenisima 1L",
+          "sku_display_name": "Leche UAT Zero lactosa La Serenisima 1L",
+          "product_main_ean": 7790742333605,
+          "product_weighable": 0,
+          "product_list_price": 2999,
+          "store_availability": [
+            "056",
+            "063",
+            "064",
+            "065",
+            "075",
+            "078",
+            "085",
+            "090",
+            "091",
+            "092",
+            "107",
+            "109",
+            "129",
+            "131",
+            "160",
+            "165",
+            "178",
+            "181",
+            "182",
+            "184",
+            "185",
+            "188",
+            "189",
+            "197",
+            "200",
+            "204",
+            "209",
+            "215",
+            "219",
+            "220",
+            "238"
+          ],
+          "product_quantity_step": 0,
+          "product_unit_of_measure": "UNI",
+          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00490600/00490643.jpg",
+          "product_format_quantity": 1,
+          "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00490600/00490643.jpg",
+          "product_minimum_quantity": 0,
+          "discounts_payment_methods": [
+            {
+              "id": "79523587",
+              "comentarios": "",
+              "precioCuota": "$2249.25",
+              "cantidadCuotas": "1",
+              "imagenDescuento": "/content/images/cdigi/ofertas/pagando-con-todas-tarjetas.png"
+            }
+          ],
+          "groups": [
+            {
+              "group_id": "catv00004106",
+              "display_name": "Leches Reducidas en Lactosa",
+              "path": "/categoria/catv00001255/catv00001295/catv00003266/catv00003281",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001255",
+                  "display_name": "Frescos"
+                },
+                {
+                  "id": "catv00001295",
+                  "display_name": "Lácteos"
+                },
+                {
+                  "id": "catv00003266",
+                  "display_name": "Leches"
+                },
+                {
+                  "id": "catv00003281",
+                  "display_name": "Leches Larga Vida"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00003281",
+              "display_name": "Leches Larga Vida",
+              "path": "/categoria/catv00001255/catv00001295/catv00003266",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001255",
+                  "display_name": "Frescos"
+                },
+                {
+                  "id": "catv00001295",
+                  "display_name": "Lácteos"
+                },
+                {
+                  "id": "catv00003266",
+                  "display_name": "Leches"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001295",
+              "display_name": "Lácteos",
+              "path": "/categoria/catv00001255",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001255",
+                  "display_name": "Frescos"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00003266",
+              "display_name": "Leches",
+              "path": "/categoria/catv00001255/catv00001295",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001255",
+                  "display_name": "Frescos"
+                },
+                {
+                  "id": "catv00001295",
+                  "display_name": "Lácteos"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001255",
+              "display_name": "Frescos",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                }
+              ]
+            }
+          ]
+        },
+        "value": "Leche UAT Zero lactosa La Serenisima 1L",
+        "is_slotted": false,
+        "labels": {},
+        "strategy": {
+          "id": "bestsellers",
+          "type": "purchase_cnt_14d_w_fallbacks"
+        },
+        "matched_terms": []
+      }
+    ],
+    "total_num_results": 5,
+    "pod": {
+      "id": "mas-vendidos-autocomplete-semestre-1",
+      "display_name": "Más vendidos",
+      "channels": [
+        "site"
+      ]
+    }
+  }
+}
